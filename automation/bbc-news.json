@@ -1,8 +1,16 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-11-29T14:50:58.849379+00:00",
+  "updatedAt": "2026-11-29T22:24:10.645048+00:00",
   "items": [
+    {
+      "title": "How fast-moving Crocombe slowed it down to seal series win",
+      "description": "Henry Crocombe is living a year on fast-forward and by helping England seal a series win over Australia he showed he can take another day in his stride.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cq70212p6rxeo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 29 Nov 2026 15:45:13 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq70212p6rxeo#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "England hold nerve to seal T20 series victory",
       "description": "Henry Crocombe holds his nerve at the death as England beat Australia by seven runs in a thrilling fourth T20 international to clinch the series 3-1 with one match to play.",
@@ -12,11 +20,19 @@
       "source": "BBC Sport"
     },
     {
-      "title": "New Zealand extend advantage over India - second Test scorecard",
+      "title": "New Zealand v India - second Test scorecard",
       "description": "Latest scorecard from the second Test between New Zealand and India in Christchurch.",
       "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242119?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 26 Nov 2026 00:00:00 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242119#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Test Match Special Podcast",
+      "description": "Reaction from Harry Brook at the SCG where England win the T20 series down under.",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pqj4jt?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 29 Nov 2026 14:45:00 GMT",
+      "guid": "https://www.bbc.co.uk/sounds/play/p0pqj4jt#0",
       "source": "BBC Sport"
     },
     {
@@ -36,19 +52,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Redmayne stars as Heat beat Scorchers - WBBL scorecard",
-      "description": "Latest scorecard from the Women's Big Bash League match between Brisbane Heat and Perth Scorchers at Adelaide's Karen Rolton Oval.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242453?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242453#0",
-      "source": "BBC Sport"
-    },
-    {
       "title": "Australia drop Lyon for New Zealand Tests",
       "description": "Australia have dropped off-spinner Nathan Lyon for the Test series against New Zealand, starting on 9 December.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/ckjre1p5g4l7o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 27 Nov 2026 22:58:01 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckjre1p5g4l7o#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckjre1p5g4l7o#1",
       "source": "BBC Sport"
     },
     {
@@ -81,14 +89,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cke893m0qnq5o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 27 Nov 2026 17:50:56 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cke893m0qnq5o#1",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Glenn makes 'free ball' history in WBBL after Dottin timed out",
-      "description": "Watch the moment England's Sarah Glenn makes history in the women's Big Bash League as she bowls at an empty set of stumps with a 'free ball', to dismiss Deandra Dottin after the batter was ruled to have taken too long to face the delivery.",
-      "link": "https://www.bbc.co.uk/sport/cricket/videos/cqglrnk7dgdko?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 26 Nov 2026 10:03:36 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/videos/cqglrnk7dgdko#1",
       "source": "BBC Sport"
     },
     {
