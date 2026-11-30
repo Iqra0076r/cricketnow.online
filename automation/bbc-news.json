@@ -1,8 +1,16 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-11-30T05:32:09.554821+00:00",
+  "updatedAt": "2026-11-30T17:58:04.292712+00:00",
   "items": [
+    {
+      "title": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
+      "description": "As accusations and denials swirl, BBC Sport looks at ball-tracking data in the search for clues over what went on during Australia's ball-tampering scandal.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 06:28:29 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "How fast-moving Crocombe slowed it down to seal series win",
       "description": "Henry Crocombe is living a year on fast-forward and by helping England seal a series win over Australia he showed he can take another day in his stride.",
@@ -20,19 +28,19 @@
       "source": "BBC Sport"
     },
     {
+      "title": "Veteran Vince signs new Hampshire T20 deal",
+      "description": "The T20 Blast's all-time leading run-scorer James Vince outlines a \"determination\" to win the competition again after signing a new Hampshire deal.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/ckr5geej1m59o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 30 Nov 2026 14:58:30 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckr5geej1m59o#0",
+      "source": "BBC Sport"
+    },
+    {
       "title": "New Zealand v India - second Test scorecard",
       "description": "Latest scorecard from the second Test between New Zealand and India in Christchurch.",
       "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242119?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 26 Nov 2026 00:00:00 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242119#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Test Match Special Podcast",
-      "description": "Reaction from Harry Brook at the SCG where England win the T20 series down under.",
-      "link": "https://www.bbc.co.uk/sounds/play/p0pqj4jt?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 14:45:00 GMT",
-      "guid": "https://www.bbc.co.uk/sounds/play/p0pqj4jt#0",
       "source": "BBC Sport"
     },
     {
@@ -44,11 +52,19 @@
       "source": "BBC Sport"
     },
     {
+      "title": "Test Match Special Podcast",
+      "description": "Reaction from Harry Brook at the SCG where England win the T20 series down under.",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pqj4jt?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 29 Nov 2026 14:45:00 GMT",
+      "guid": "https://www.bbc.co.uk/sounds/play/p0pqj4jt#1",
+      "source": "BBC Sport"
+    },
+    {
       "title": "Cricket Australia may not like sandpaper forum findings - Vaughan",
       "description": "Cricket Australia will not like what it finds from a forum into the sandpaper scandal, according to former England captain Michael Vaughan.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5pv903jvy2po?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 27 Nov 2026 14:05:57 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5pv903jvy2po#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5pv903jvy2po#1",
       "source": "BBC Sport"
     },
     {
@@ -80,7 +96,7 @@
       "description": "As Australia's use of sandpaper to alter the ball in 2018 dominates the cricket headlines, BBC Sport looks at other ball-tampering incidents.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmjeqy454zwdo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 27 Nov 2026 14:16:58 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmjeqy454zwdo#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmjeqy454zwdo#2",
       "source": "BBC Sport"
     },
     {
@@ -88,7 +104,7 @@
       "description": "Lancashire confirm Will Porterfield and Kabir Ali, their lead batting and bowling coaches, have left the club.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cke893m0qnq5o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 27 Nov 2026 17:50:56 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cke893m0qnq5o#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cke893m0qnq5o#2",
       "source": "BBC Sport"
     },
     {
@@ -105,14 +121,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cv0l34jzx0w4o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 26 Nov 2026 06:15:15 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cv0l34jzx0w4o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Dottin out to 'free ball' after historic WBBL decision",
-      "description": "Brisbane's Sarah Glenn bowls to an empty set of stumps to dismiss Melbourne Renegade's Deandra Dottin after she is deemed too slow to reach the crease and face her first delivery.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cx7v2rm8477ro?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 25 Nov 2026 12:34:42 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cx7v2rm8477ro#2",
       "source": "BBC Sport"
     },
     {
@@ -137,14 +145,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/ckwy8gj013elo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 25 Nov 2026 23:50:02 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckwy8gj013elo#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Sooryavanshi, 15, breaks sixes record by scoring 204 off 53 balls",
-      "description": "India's 15-year-old sensation Vaibhav Sooryavanshi blazes 204 from 53 balls for India A, almost halving the record for the fastest double-century in List A cricket.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c6y9709xx4qwo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 24 Nov 2026 14:52:50 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6y9709xx4qwo#2",
       "source": "BBC Sport"
     },
     {
