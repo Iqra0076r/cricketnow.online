@@ -1,8 +1,16 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-01T08:22:05.015518+00:00",
+  "updatedAt": "2026-12-02T07:26:57.874867+00:00",
   "items": [
+    {
+      "title": "India's Gambhir hits back at critics after NZ draw",
+      "description": "India coach Gautam Gambhir hits back at critics after his team selection for the drawn Test series against New Zealand is questioned.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cw4gnkx9ynv9o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 11:46:48 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw4gnkx9ynv9o#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "Rew debut start of something special - Banton",
       "description": "Stand-in England captain Tom Banton predicts \"the start of something special\" when Thomas Rew makes his international debut against Australia on Wednesday.",
@@ -12,19 +20,59 @@
       "source": "BBC Sport"
     },
     {
-      "title": "South Africa v Bangladesh - first ODI scorecard",
-      "description": "Latest scorecard from the first one-day international between South Africa and Bangladesh in KuGompo City.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237002?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237002#0",
+      "title": "Australia players are one room together - Head",
+      "description": "Australia batter Travis Head hopes \"the cricket can do the talking\" when the Test series against New Zealand starts next week amid the sandpaper fallout.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/ck9q818d85n5o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 08:42:09 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ck9q818d85n5o#0",
       "source": "BBC Sport"
     },
     {
-      "title": "New Zealand and India draw second Test - scorecard",
-      "description": "Latest scorecard from the second Test between New Zealand and India in Christchurch.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242119?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 26 Nov 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242119#0",
+      "title": "Champions Warwickshire begin defence away to Somerset",
+      "description": "County Champions Warwickshire launch their title defence with a trip to Somerset on 2 April - the earliest-ever start to a season.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvglrg661jp2o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 10:29:21 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvglrg661jp2o#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Injury replacements to remain in County Championship",
+      "description": "Injury replacements will remain a fixture in the County Championship following a trial during the 2026 season.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c893rny7pxr9o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 12:07:34 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c893rny7pxr9o#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Kent reopen social media comments after 'shielding players'",
+      "description": "Kent reopen comments on their social media accounts, after suspending them last season as a \"duty of care\" to players.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cwp9dk5ege3zo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 13:49:35 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cwp9dk5ege3zo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Chelmsford to host Test match cricket for first time",
+      "description": "Essex's Ambassador Cruise Line Ground will host a one-off Test match between Ireland and Bangladesh next year.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cm0evxdrvvqqo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 09:05:59 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cm0evxdrvvqqo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "South Africa cruise past Bangladesh in first ODI - scorecard",
+      "description": "Latest scorecard from the first one-day international between South Africa and Bangladesh in KuGompo City.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237002?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237002#1",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Heat beat Renegades in super over - WBBL Knockout scorecard",
+      "description": "Latest scorecard from the Women's Big Bash League Knockout match between Melbourne Renegades and Brisbane Heat at Melbourne's Junction Oval.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242455?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242455#1",
       "source": "BBC Sport"
     },
     {
@@ -32,7 +80,7 @@
       "description": "As accusations and denials swirl, BBC Sport looks at ball-tracking data in the search for clues over what went on during Australia's ball-tampering scandal.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 30 Nov 2026 06:28:29 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o#1",
       "source": "BBC Sport"
     },
     {
@@ -40,7 +88,7 @@
       "description": "The T20 Blast's all-time leading run-scorer James Vince outlines a \"determination\" to win the competition again after signing a new Hampshire deal.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/ckr5geej1m59o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 30 Nov 2026 14:58:30 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckr5geej1m59o#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckr5geej1m59o#1",
       "source": "BBC Sport"
     },
     {
@@ -48,7 +96,7 @@
       "description": "Henry Crocombe is living a year on fast-forward and by helping England seal a series win over Australia he showed he can take another day in his stride.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cq70212p6rxeo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 29 Nov 2026 15:45:13 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq70212p6rxeo#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq70212p6rxeo#1",
       "source": "BBC Sport"
     },
     {
@@ -56,15 +104,7 @@
       "description": "Henry Crocombe holds his nerve at the death as England beat Australia by seven runs in a thrilling fourth T20 international to clinch the series 3-1 with one match to play.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c8752qglyp5xo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 29 Nov 2026 12:48:26 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c8752qglyp5xo#1",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Test Match Special Podcast",
-      "description": "Reaction from Harry Brook at the SCG where England win the T20 series down under.",
-      "link": "https://www.bbc.co.uk/sounds/play/p0pqj4jt?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 14:45:00 GMT",
-      "guid": "https://www.bbc.co.uk/sounds/play/p0pqj4jt#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c8752qglyp5xo#2",
       "source": "BBC Sport"
     },
     {
@@ -72,7 +112,15 @@
       "description": "Cricket Australia will not like what it finds from a forum into the sandpaper scandal, according to former England captain Michael Vaughan.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5pv903jvy2po?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 27 Nov 2026 14:05:57 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5pv903jvy2po#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5pv903jvy2po#2",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Test Match Special Podcast",
+      "description": "Reaction from Harry Brook at the SCG where England win the T20 series down under.",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pqj4jt?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 29 Nov 2026 14:45:00 GMT",
+      "guid": "https://www.bbc.co.uk/sounds/play/p0pqj4jt#2",
       "source": "BBC Sport"
     },
     {
@@ -80,7 +128,7 @@
       "description": "Australia have dropped off-spinner Nathan Lyon for the Test series against New Zealand, starting on 9 December.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/ckjre1p5g4l7o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 27 Nov 2026 22:58:01 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckjre1p5g4l7o#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckjre1p5g4l7o#2",
       "source": "BBC Sport"
     },
     {
@@ -88,7 +136,7 @@
       "description": "Cricket Australia's fresh independent probe into the sandpapergate scandal has been widened to include the 2017-18 Ashes series against England.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cxdd1335nyj0o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 27 Nov 2026 07:47:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cxdd1335nyj0o#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cxdd1335nyj0o#2",
       "source": "BBC Sport"
     },
     {
@@ -100,51 +148,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "England outclass Aussies again to take series lead",
-      "description": "England reaffirm their advantage over a struggling Australia in white-ball cricket with a seven-wicket thrashing in the third T20 at The Gabba.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cm9d704g26z4o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 11:45:14 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cm9d704g26z4o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Porterfield and Ali leave Lancashire as exodus continues",
-      "description": "Lancashire confirm Will Porterfield and Kabir Ali, their lead batting and bowling coaches, have left the club.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cke893m0qnq5o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 27 Nov 2026 17:50:56 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cke893m0qnq5o#2",
-      "source": "BBC Sport"
-    },
-    {
       "title": "Pant joins New Zealand club match under false name",
       "description": "India wicketkeeper Rishabh Pant unexpectedly joins a club game in Christchurch before the second Test against New Zealand and scores 54 off 21 balls.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/crx27984p14jo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 26 Nov 2026 16:21:44 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/crx27984p14jo#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Hundred adds semi-finals from 2027",
-      "description": "An extra match will be added to The Hundred for the first time in 2027 with the introduction of four-team semi-finals.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cv0l34jzx0w4o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 26 Nov 2026 06:15:15 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cv0l34jzx0w4o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Gloucs CEO 'confident' Bristol rebrand will work",
-      "description": "Gloucestershire are \"really confident\" their rebrand to Bristol Lions for the T20 Blast will work, says outgoing CEO Neil Priscott.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmedqv8l19n9o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 26 Nov 2026 17:36:54 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmedqv8l19n9o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Motorcycle passenger who took stunning cricket catch found",
-      "description": "Mehran Khan amazed sports fans around the world when he caught a cricket ball while sitting on the back of a moving motorcycle.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/ckwy8gj013elo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 25 Nov 2026 23:50:02 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckwy8gj013elo#2",
       "source": "BBC Sport"
     },
     {
