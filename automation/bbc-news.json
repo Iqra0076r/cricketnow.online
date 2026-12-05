@@ -1,7 +1,7 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-05T10:00:23.349060+00:00",
+  "updatedAt": "2026-12-05T19:43:58.412587+00:00",
   "items": [
     {
       "title": "Bancroft in Test contention despite Cummins issues",
@@ -9,6 +9,14 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 05 Dec 2026 08:29:27 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Sixers beat Scorchers by one wicket in thriller - WBBL final scorecard",
+      "description": "Latest scorecard from the Women's Big Bash League final between Sydney Sixers and Perth Scorchers at North Sydney Oval.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242457?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242457#0",
       "source": "BBC Sport"
     },
     {
@@ -25,6 +33,14 @@
       "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237003?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 04 Dec 2026 00:00:00 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237003#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Jersey suffer big UAE loss in opening qualifier",
+      "description": "Jersey experience a tough start to their ICC Cricket World Cup Qualifier Play-off campaign as they are comprehensively beaten by the UAE.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cm752xp9wkreo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 08:08:56 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cm752xp9wkreo#0",
       "source": "BBC Sport"
     },
     {
@@ -48,7 +64,7 @@
       "description": "England were \"absolutely convinced\" that Australia were ball-tampering during 2017-18 Ashes and asked camera crews to look for proof, says Paul Farbrace.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/ckq6ev4nzgqqo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 09:16:36 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckq6ev4nzgqqo#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckq6ev4nzgqqo#1",
       "source": "BBC Sport"
     },
     {
@@ -88,7 +104,7 @@
       "description": "Former Warwickshire captain and team manager and England fast bowler David Brown dies, at the age of 84.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cjzx93k5wrv1o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 18:53:31 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cjzx93k5wrv1o#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cjzx93k5wrv1o#2",
       "source": "BBC Sport"
     },
     {
@@ -137,14 +153,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cvglrg661jp2o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 10:29:21 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvglrg661jp2o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "India's Gambhir hits back at critics after NZ draw",
-      "description": "India coach Gautam Gambhir hits back at critics after his team selection for the drawn Test series against New Zealand is questioned.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cw4gnkx9ynv9o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 11:46:48 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw4gnkx9ynv9o#2",
       "source": "BBC Sport"
     },
     {
