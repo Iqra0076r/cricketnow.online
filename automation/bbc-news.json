@@ -1,8 +1,16 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-05T00:27:02.955331+00:00",
+  "updatedAt": "2026-12-05T10:00:23.349060+00:00",
   "items": [
+    {
+      "title": "Bancroft in Test contention despite Cummins issues",
+      "description": "Australia coach Andrew McDonald says Cameron Bancroft remains under consideration for the New Zealand Test series despite his issues with Pat Cummins over the sandpaper scandal.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 08:29:27 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "ECB could block players from Afghanistan league",
       "description": "Some English players could be denied permission to play in the controversial Afghanistan Premier League despite the competition being ratified by the International Cricket Council.",
@@ -36,14 +44,6 @@
       "source": "BBC Sport"
     },
     {
-      "title": "One-quarter of players say Tests most important format",
-      "description": "Only 26% professional cricketers around the world picked Test cricket as the most important format in a new survey by the global players union.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cklyew4z8w31o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 12:03:04 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cklyew4z8w31o#0",
-      "source": "BBC Sport"
-    },
-    {
       "title": "England 'asked cameras to look for 2017-18 Ashes ball-tampering'",
       "description": "England were \"absolutely convinced\" that Australia were ball-tampering during 2017-18 Ashes and asked camera crews to look for proof, says Paul Farbrace.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/ckq6ev4nzgqqo?at_medium=RSS&at_campaign=rss",
@@ -52,11 +52,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Scorchers beat Heat in super over to reach WBBL final - scorecard",
-      "description": "Full scorecard as Perth Scorchers face Brisbane Heat in the Women's Big Bash Challenger.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242456?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242456#0",
+      "title": "One-quarter of players say Tests most important format",
+      "description": "Only 26% professional cricketers around the world picked Test cricket as the most important format in a new survey by the global players union.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cklyew4z8w31o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 12:03:04 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cklyew4z8w31o#1",
       "source": "BBC Sport"
     },
     {
@@ -96,7 +96,15 @@
       "description": "Worcestershire opener Jake Libby signs a new contract, tying him to the Pears until 2028.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmx2rxyz9g1po?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 15:00:26 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmx2rxyz9g1po#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmx2rxyz9g1po#2",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Scorchers beat Heat in super over to reach WBBL final - scorecard",
+      "description": "Full scorecard as Perth Scorchers face Brisbane Heat in the Women's Big Bash Challenger.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242456?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242456#2",
       "source": "BBC Sport"
     },
     {
@@ -105,14 +113,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/ckvg2j157nxxo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Dec 2026 12:26:24 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckvg2j157nxxo#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Champions Warwickshire begin defence away to Somerset",
-      "description": "County Champions Warwickshire launch their title defence with a trip to Somerset on 2 April - the earliest-ever start to a season.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvglrg661jp2o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 10:29:21 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvglrg661jp2o#2",
       "source": "BBC Sport"
     },
     {
@@ -132,27 +132,19 @@
       "source": "BBC Sport"
     },
     {
+      "title": "Champions Warwickshire begin defence away to Somerset",
+      "description": "County Champions Warwickshire launch their title defence with a trip to Somerset on 2 April - the earliest-ever start to a season.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvglrg661jp2o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 01 Dec 2026 10:29:21 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvglrg661jp2o#2",
+      "source": "BBC Sport"
+    },
+    {
       "title": "India's Gambhir hits back at critics after NZ draw",
       "description": "India coach Gautam Gambhir hits back at critics after his team selection for the drawn Test series against New Zealand is questioned.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cw4gnkx9ynv9o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 01 Dec 2026 11:46:48 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw4gnkx9ynv9o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Injury replacements to remain in County Championship",
-      "description": "Injury replacements will remain a fixture in the County Championship following a trial during the 2026 season.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c893rny7pxr9o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 12:07:34 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c893rny7pxr9o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Sandpapergate: Can ball-tracking stats tell us what happened and when?",
-      "description": "As accusations and denials swirl, BBC Sport looks at ball-tracking data in the search for clues over what went on during Australia's ball-tampering scandal.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 30 Nov 2026 06:28:29 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cx5y1e4v68l5o#2",
       "source": "BBC Sport"
     },
     {
