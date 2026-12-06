@@ -1,14 +1,14 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-06T01:22:59.092359+00:00",
+  "updatedAt": "2026-12-06T09:43:45.047473+00:00",
   "items": [
     {
-      "title": "Bancroft in Test contention despite Cummins issues",
-      "description": "Australia coach Andrew McDonald says Cameron Bancroft remains under consideration for the New Zealand Test series despite his issues with Pat Cummins over the sandpaper scandal.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 08:29:27 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo#0",
+      "title": "Australia 'prepared' for boos and Bancroft left out",
+      "description": "Travis Head says the Australia team are \"prepared\" for a hostile reception from their own fans in the Test series against New Zealand as fellow batter Cameron Bancroft misses out on a place in the squad.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c94gn0myxx21o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 09:22:24 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c94gn0myxx21o#0",
       "source": "BBC Sport"
     },
     {
@@ -44,6 +44,14 @@
       "source": "BBC Sport"
     },
     {
+      "title": "Bancroft in Test contention despite Cummins issues",
+      "description": "Australia coach Andrew McDonald says Cameron Bancroft remains under consideration for the New Zealand Test series despite his issues with Pat Cummins over the sandpaper scandal.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 08:29:27 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo#0",
+      "source": "BBC Sport"
+    },
+    {
       "title": "Essex paceman Porter agrees contract extension",
       "description": "Essex pace bowler Jamie Porter agrees a new long-term contract extension which will see him remain with the county until the end of the 2029 season.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cj752xpn94xvo?at_medium=RSS&at_campaign=rss",
@@ -56,7 +64,7 @@
       "description": "Asa Tribe hopes his England debut is the first of many appearances across all three formats for his new country.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cxj05np895y8o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 04 Dec 2026 08:42:57 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cxj05np895y8o#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cxj05np895y8o#1",
       "source": "BBC Sport"
     },
     {
@@ -96,7 +104,7 @@
       "description": "Former England wicketkeeper Matt Prior is recommended by the Sussex board to become the county's new president.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cm4gnr38jjzxo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 11:43:30 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cm4gnr38jjzxo#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cm4gnr38jjzxo#2",
       "source": "BBC Sport"
     },
     {
@@ -145,14 +153,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c6n908qy88v2o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Dec 2026 14:06:10 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6n908qy88v2o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Champions Warwickshire begin defence away to Somerset",
-      "description": "County Champions Warwickshire launch their title defence with a trip to Somerset on 2 April - the earliest-ever start to a season.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvglrg661jp2o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 01 Dec 2026 10:29:21 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvglrg661jp2o#2",
       "source": "BBC Sport"
     },
     {
