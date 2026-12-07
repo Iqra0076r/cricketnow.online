@@ -1,8 +1,16 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-07T01:39:39.673998+00:00",
+  "updatedAt": "2026-12-07T10:50:37.253251+00:00",
   "items": [
+    {
+      "title": "Filer's need for speed -  being the fastest female bowler in England",
+      "description": "England's fastest female bowler on speed in the women's game, bowling fast, technique and those who threaten her crown.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c804w1ze2945o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 10:01:04 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c804w1ze2945o#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "Tongue ruled out of South Africa tour",
       "description": "England pace bowler Josh Tongue will miss the Test and one-day series in South Africa after failing to revover from a toe injury.",
@@ -17,6 +25,14 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c94gn0myxx21o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 06 Dec 2026 09:22:24 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c94gn0myxx21o#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Brennan guides Jersey to first win in World Cup qualifiers",
+      "description": "Charlie Brennan's knock of 78 helps Jersey recover to beat Kuwait by six wickets and get their first win in the ICC Cricket World Cup Qualifier play-offs.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/ckzd97jglry2o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 09:46:25 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckzd97jglry2o#0",
       "source": "BBC Sport"
     },
     {
@@ -41,22 +57,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237003?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 04 Dec 2026 00:00:00 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237003#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Jersey suffer big UAE loss in opening qualifier",
-      "description": "Jersey experience a tough start to their ICC Cricket World Cup Qualifier Play-off campaign as they are comprehensively beaten by the UAE.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cm752xp9wkreo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 08:08:56 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cm752xp9wkreo#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Bancroft in Test contention despite Cummins issues",
-      "description": "Australia coach Andrew McDonald says Cameron Bancroft remains under consideration for the New Zealand Test series despite his issues with Pat Cummins over the sandpaper scandal.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 08:29:27 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo#0",
       "source": "BBC Sport"
     },
     {
@@ -92,19 +92,27 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Jersey closer than ever to ODI status - but can they take 'huge opportunity'?",
-      "description": "Jersey prepare for the penultimate round of Cricket World Cup qualifying aiming to secure One Day International status",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c6n831e42z04o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 06:50:51 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6n831e42z04o#1",
-      "source": "BBC Sport"
-    },
-    {
       "title": "Gambhir hits back at India critics",
       "description": "Gambhir has questioned the value of some of India's most respected cricket voices.",
       "link": "https://www.bbc.co.uk/sounds/play/w3ct99g9?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 15:12:00 GMT",
       "guid": "https://www.bbc.co.uk/sounds/play/w3ct99g9#2",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Bancroft in Test contention despite Cummins issues",
+      "description": "Australia coach Andrew McDonald says Cameron Bancroft remains under consideration for the New Zealand Test series despite his issues with Pat Cummins over the sandpaper scandal.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 08:29:27 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo#2",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Jersey closer than ever to ODI status - but can they take 'huge opportunity'?",
+      "description": "Jersey prepare for the penultimate round of Cricket World Cup qualifying aiming to secure One Day International status",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c6n831e42z04o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 03 Dec 2026 06:50:51 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6n831e42z04o#2",
       "source": "BBC Sport"
     },
     {
@@ -137,14 +145,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242456?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 00:00:00 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242456#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Lancashire appoint Hogg and Law to coaching staff",
-      "description": "Lancashire appoint Stuart Law as batting coach and Kyle Hogg as bowling coach.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/ckvg2j157nxxo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 12:26:24 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckvg2j157nxxo#2",
       "source": "BBC Sport"
     },
     {
