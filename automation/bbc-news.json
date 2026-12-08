@@ -1,8 +1,24 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-08T01:02:08.447785+00:00",
+  "updatedAt": "2026-12-08T12:40:44.708800+00:00",
   "items": [
+    {
+      "title": "Australia's civil war rumbles on - could they really get booed?",
+      "description": "Australian cricket continues to wrestle with the ghosts of sandpapergate as the team braces itself to be booed by their own fans, writes Henry Moeran.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cr8943l5q9geo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 11:25:25 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cr8943l5q9geo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Sandpapergate may never be resolved - Cummins",
+      "description": "Australia captain Pat Cummins believes the parties linked to the 2018 ball-tampering scandal might need to \"respectfully agree to disagree\" and \"move on\" following a month of renewed scrutiny.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmd61py889vzo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 09:17:03 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmd61py889vzo#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "Former England captain Knight retires from cricket",
       "description": "Former England captain Heather Knight announces her retirement from cricket at the conclusion of the Women's Big Bash League, having retired from international duty earlier this year.",
@@ -28,14 +44,6 @@
       "source": "BBC Sport"
     },
     {
-      "title": "South Africa beat Bangladesh to sweep ODI series - scorecard",
-      "description": "Latest scorecard from the third one-day international between South Africa and Bangladesh at Cape Town.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237004?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237004#0",
-      "source": "BBC Sport"
-    },
-    {
       "title": "Tongue ruled out of South Africa tour",
       "description": "England pace bowler Josh Tongue will miss the Test and one-day series in South Africa after failing to revover from a toe injury.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c38x0yzykgnyo?at_medium=RSS&at_campaign=rss",
@@ -44,19 +52,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Australia prepared for boos and Bancroft misses out",
-      "description": "Travis Head says the Australia team are \"prepared\" for a hostile reception from their own fans in the Test series against New Zealand as fellow batter Cameron Bancroft misses out on a place in the squad.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c94gn0myxx21o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 09:22:24 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c94gn0myxx21o#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Sixers beat Scorchers by one wicket in thriller - WBBL final scorecard",
-      "description": "Latest scorecard from the Women's Big Bash League final between Sydney Sixers and Perth Scorchers at North Sydney Oval.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242457?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242457#0",
+      "title": "ECB could block players from Afghanistan league",
+      "description": "Some English players could be denied permission to play in the controversial Afghanistan Premier League despite the competition being ratified by the International Cricket Council.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c9vg2d627gn6o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 09:58:59 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c9vg2d627gn6o#0",
       "source": "BBC Sport"
     },
     {
@@ -68,11 +68,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "ECB could block players from Afghanistan league",
-      "description": "Some English players could be denied permission to play in the controversial Afghanistan Premier League despite the competition being ratified by the International Cricket Council.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c9vg2d627gn6o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 09:58:59 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c9vg2d627gn6o#1",
+      "title": "Australia prepared for boos and Bancroft misses out",
+      "description": "Travis Head says the Australia team are \"prepared\" for a hostile reception from their own fans in the Test series against New Zealand as fellow batter Cameron Bancroft misses out on a place in the squad.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c94gn0myxx21o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 06 Dec 2026 09:22:24 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c94gn0myxx21o#1",
       "source": "BBC Sport"
     },
     {
@@ -84,19 +84,19 @@
       "source": "BBC Sport"
     },
     {
-      "title": "South Africa thrash Bangladesh in second ODI - scorecard",
-      "description": "Latest scorecard from the second one-day international between South Africa and Bangladesh in Gqeberha.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237003?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237003#1",
+      "title": "Sixers beat Scorchers by one wicket in thriller - WBBL final scorecard",
+      "description": "Latest scorecard from the Women's Big Bash League final between Sydney Sixers and Perth Scorchers at North Sydney Oval.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242457?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 05 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242457#1",
       "source": "BBC Sport"
     },
     {
-      "title": "Tribe aiming for more England games after debut",
-      "description": "Asa Tribe hopes his England debut is the first of many appearances across all three formats for his new country.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cxj05np895y8o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 08:42:57 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cxj05np895y8o#1",
+      "title": "South Africa beat Bangladesh to sweep ODI series - scorecard",
+      "description": "Latest scorecard from the third one-day international between South Africa and Bangladesh at Cape Town.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237004?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237004#1",
       "source": "BBC Sport"
     },
     {
