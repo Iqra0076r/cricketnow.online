@@ -1,14 +1,30 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-08T12:40:44.708800+00:00",
+  "updatedAt": "2026-12-09T00:28:37.331219+00:00",
   "items": [
+    {
+      "title": "Carse in contention for Test return in South Africa",
+      "description": "England fast bowler Brydon Carse is in contention for a recall to the Test squad for the series against South Africa, says head coach Stephen Fleming.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c3pw4pzz787jo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 20:23:12 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c3pw4pzz787jo#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "Australia's civil war rumbles on - could they really get booed?",
       "description": "Australian cricket continues to wrestle with the ghosts of sandpapergate as the team braces itself to be booed by their own fans, writes Henry Moeran.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cr8943l5q9geo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 08 Dec 2026 11:25:25 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cr8943l5q9geo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Ex-England captain Stokes signs new Durham deal",
+      "description": "Former England captain Ben Stokes signs a \"flexible\" deal with Durham for the 2027 season.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmkg5p8wp0r5o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 17:16:27 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmkg5p8wp0r5o#0",
       "source": "BBC Sport"
     },
     {
@@ -28,11 +44,19 @@
       "source": "BBC Sport"
     },
     {
+      "title": "Test Match Special Podcast",
+      "description": "Pat Cummins and Michael Vaughan speak before the first Australia vs New Zealand Test.",
+      "link": "https://www.bbc.co.uk/sounds/play/p0ps2w55?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 08 Dec 2026 10:11:00 GMT",
+      "guid": "https://www.bbc.co.uk/sounds/play/p0ps2w55#0",
+      "source": "BBC Sport"
+    },
+    {
       "title": "West Indies legend Walsh appointed Zimbabwe coach",
       "description": "Zimbabwe appoint West Indies legend Courtney Walsh as head coach of their men's national team.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/ckq6ejd2p5yro?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 07 Dec 2026 22:21:01 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckq6ejd2p5yro#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckq6ejd2p5yro#1",
       "source": "BBC Sport"
     },
     {
@@ -40,7 +64,7 @@
       "description": "England's fastest female bowler on speed in the women's game, bowling fast, technique and those who threaten her crown.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c804w1ze2945o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 07 Dec 2026 10:01:04 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c804w1ze2945o#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c804w1ze2945o#1",
       "source": "BBC Sport"
     },
     {
@@ -48,15 +72,7 @@
       "description": "England pace bowler Josh Tongue will miss the Test and one-day series in South Africa after failing to revover from a toe injury.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c38x0yzykgnyo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 06 Dec 2026 10:00:36 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c38x0yzykgnyo#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "ECB could block players from Afghanistan league",
-      "description": "Some English players could be denied permission to play in the controversial Afghanistan Premier League despite the competition being ratified by the International Cricket Council.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c9vg2d627gn6o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 09:58:59 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c9vg2d627gn6o#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c38x0yzykgnyo#1",
       "source": "BBC Sport"
     },
     {
@@ -76,19 +92,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Essex paceman Porter agrees contract extension",
-      "description": "Essex pace bowler Jamie Porter agrees a new long-term contract extension which will see him remain with the county until the end of the 2029 season.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cj752xpn94xvo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 15:17:59 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cj752xpn94xvo#1",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Sixers beat Scorchers by one wicket in thriller - WBBL final scorecard",
-      "description": "Latest scorecard from the Women's Big Bash League final between Sydney Sixers and Perth Scorchers at North Sydney Oval.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242457?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242457#1",
+      "title": "ECB could block players from Afghanistan league",
+      "description": "Some English players could be denied permission to play in the controversial Afghanistan Premier League despite the competition being ratified by the International Cricket Council.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c9vg2d627gn6o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 09:58:59 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c9vg2d627gn6o#2",
       "source": "BBC Sport"
     },
     {
@@ -96,7 +104,7 @@
       "description": "Latest scorecard from the third one-day international between South Africa and Bangladesh at Cape Town.",
       "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237004?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 07 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237004#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237004#2",
       "source": "BBC Sport"
     },
     {
@@ -105,6 +113,14 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/ckq6ev4nzgqqo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 09:16:36 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckq6ev4nzgqqo#2",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Essex paceman Porter agrees contract extension",
+      "description": "Essex pace bowler Jamie Porter agrees a new long-term contract extension which will see him remain with the county until the end of the 2029 season.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cj752xpn94xvo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 04 Dec 2026 15:17:59 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cj752xpn94xvo#2",
       "source": "BBC Sport"
     },
     {
@@ -124,43 +140,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Jersey closer than ever to ODI status - but can they take 'huge opportunity'?",
-      "description": "Jersey prepare for the penultimate round of Cricket World Cup qualifying aiming to secure One Day International status",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c6n831e42z04o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 06:50:51 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6n831e42z04o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Ex-England wicketkeeper Prior to become Sussex president",
-      "description": "Former England wicketkeeper Matt Prior is recommended by the Sussex board to become the county's new president.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cm4gnr38jjzxo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 11:43:30 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cm4gnr38jjzxo#2",
-      "source": "BBC Sport"
-    },
-    {
       "title": "Ex-Warwickshire & England fast bowler Brown dies",
       "description": "Former Warwickshire captain and team manager and England fast bowler David Brown dies, at the age of 84.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cjzx93k5wrv1o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 18:53:31 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cjzx93k5wrv1o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Worcestershire opener Libby signs new contract",
-      "description": "Worcestershire opener Jake Libby signs a new contract, tying him to the Pears until 2028.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmx2rxyz9g1po?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 15:00:26 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmx2rxyz9g1po#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Scorchers beat Heat in super over to reach WBBL final - scorecard",
-      "description": "Full scorecard as Perth Scorchers face Brisbane Heat in the Women's Big Bash Challenger.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242456?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242456#2",
       "source": "BBC Sport"
     },
     {
@@ -207,7 +191,7 @@
       "title": "When is England's tour of Bangladesh this winter?",
       "description": "BBC Sport's Ask Me Anything team looks into England's upcoming two-Test series in Bangladesh",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cq0k03edrmm6o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 15 Oct 2026 11:57:45 GMT",
+      "published": "Tue, 08 Dec 2026 13:48:53 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq0k03edrmm6o#6",
       "source": "BBC Sport"
     },
@@ -241,6 +225,22 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cy5zk6r5p6po?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 08 Sep 2026 10:30:07 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cy5zk6r5p6po#6",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "How often does a team forfeit an innings?",
+      "description": "BBC Sport's Ask Me Anything team looks into how often teams have forfeited an innings in the history of the County Championship",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 02 Sep 2026 13:16:46 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o#6",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "What are the ICC pitch ratings and how does the system work?",
+      "description": "BBC Sport's Ask Me Anything team explains pitch ratings after the Lord's pitch was rated 'unsatisfactory' by ICC.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 09 Jun 2026 12:57:25 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
       "source": "BBC Sport"
     }
   ]
