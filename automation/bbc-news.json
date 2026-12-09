@@ -1,14 +1,54 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-09T00:28:37.331219+00:00",
+  "updatedAt": "2026-12-09T14:00:30.977459+00:00",
   "items": [
+    {
+      "title": "Boos for Australia captain Cummins on Test return",
+      "description": "Captain Pat Cummins is booed by parts of the Australian crowd in the first Test against New Zealand on his first appearance since the sandpapergate scandal reignited.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvwy02kz20jko?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 10:38:24 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvwy02kz20jko#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "How friends risked a house deposit on radio rights after sandpapergate",
+      "description": "How three Australians bet a house deposit and an overheating mobile phone on a cricket series nobody else wanted in the aftermath of 'sandpapergate'.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 06:34:19 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "CSA Invitation XI v England - warm-up scorecard",
+      "description": "Latest scorecard as England face a CSA Invitation XI in a three-day warm-up.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242326?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242326#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "Carse in contention for Test return in South Africa",
       "description": "England fast bowler Brydon Carse is in contention for a recall to the Test squad for the series against South Africa, says head coach Stephen Fleming.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c3pw4pzz787jo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 08 Dec 2026 20:23:12 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c3pw4pzz787jo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Jersey suffer Uganda loss in World Cup qualifier",
+      "description": "Jersey are beaten by 32 runs by Uganda in their latest ICC Cricket World Cup Qualifier Play-off match.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cw7725e5p1xno?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 10:16:24 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw7725e5p1xno#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Derbyshire sign South Africa batsman Esterhuizen",
+      "description": "Derbyshire sign South Africa batsman Connor Esterhuizen on a deal covering most of the 2027 season.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cqy4j211k0zeo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 10:54:57 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqy4j211k0zeo#0",
       "source": "BBC Sport"
     },
     {
@@ -24,7 +64,7 @@
       "description": "Former England captain Ben Stokes signs a \"flexible\" deal with Durham for the 2027 season.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmkg5p8wp0r5o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 08 Dec 2026 17:16:27 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmkg5p8wp0r5o#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmkg5p8wp0r5o#1",
       "source": "BBC Sport"
     },
     {
@@ -32,7 +72,7 @@
       "description": "Australia captain Pat Cummins believes the parties linked to the 2018 ball-tampering scandal might need to \"respectfully agree to disagree\" and \"move on\" following a month of renewed scrutiny.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmd61py889vzo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 08 Dec 2026 09:17:03 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmd61py889vzo#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmd61py889vzo#1",
       "source": "BBC Sport"
     },
     {
@@ -40,7 +80,7 @@
       "description": "Former England captain Heather Knight announces her retirement from cricket at the conclusion of the Women's Big Bash League, having retired from international duty earlier this year.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cqwy4w0jzvxvo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 07 Dec 2026 22:09:33 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqwy4w0jzvxvo#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqwy4w0jzvxvo#1",
       "source": "BBC Sport"
     },
     {
@@ -48,15 +88,7 @@
       "description": "Pat Cummins and Michael Vaughan speak before the first Australia vs New Zealand Test.",
       "link": "https://www.bbc.co.uk/sounds/play/p0ps2w55?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 08 Dec 2026 10:11:00 GMT",
-      "guid": "https://www.bbc.co.uk/sounds/play/p0ps2w55#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "West Indies legend Walsh appointed Zimbabwe coach",
-      "description": "Zimbabwe appoint West Indies legend Courtney Walsh as head coach of their men's national team.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/ckq6ejd2p5yro?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 22:21:01 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckq6ejd2p5yro#1",
+      "guid": "https://www.bbc.co.uk/sounds/play/p0ps2w55#1",
       "source": "BBC Sport"
     },
     {
@@ -68,27 +100,19 @@
       "source": "BBC Sport"
     },
     {
+      "title": "West Indies legend Walsh appointed Zimbabwe coach",
+      "description": "Zimbabwe appoint West Indies legend Courtney Walsh as head coach of their men's national team.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/ckq6ejd2p5yro?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 07 Dec 2026 22:21:01 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckq6ejd2p5yro#2",
+      "source": "BBC Sport"
+    },
+    {
       "title": "Tongue ruled out of South Africa tour",
       "description": "England pace bowler Josh Tongue will miss the Test and one-day series in South Africa after failing to revover from a toe injury.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c38x0yzykgnyo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 06 Dec 2026 10:00:36 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c38x0yzykgnyo#1",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Brennan guides Jersey to first win in World Cup qualifiers",
-      "description": "Charlie Brennan's knock of 78 helps Jersey recover to beat Kuwait by six wickets and get their first win in the ICC Cricket World Cup Qualifier play-offs.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/ckzd97jglry2o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 09:46:25 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckzd97jglry2o#1",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Australia prepared for boos and Bancroft misses out",
-      "description": "Travis Head says the Australia team are \"prepared\" for a hostile reception from their own fans in the Test series against New Zealand as fellow batter Cameron Bancroft misses out on a place in the squad.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c94gn0myxx21o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 06 Dec 2026 09:22:24 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c94gn0myxx21o#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c38x0yzykgnyo#2",
       "source": "BBC Sport"
     },
     {
@@ -129,22 +153,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cklyew4z8w31o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 12:03:04 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cklyew4z8w31o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Bancroft in Test contention despite Cummins issues",
-      "description": "Australia coach Andrew McDonald says Cameron Bancroft remains under consideration for the New Zealand Test series despite his issues with Pat Cummins over the sandpaper scandal.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 05 Dec 2026 08:29:27 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Ex-Warwickshire & England fast bowler Brown dies",
-      "description": "Former Warwickshire captain and team manager and England fast bowler David Brown dies, at the age of 84.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cjzx93k5wrv1o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 18:53:31 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cjzx93k5wrv1o#2",
       "source": "BBC Sport"
     },
     {
@@ -233,14 +241,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Sep 2026 13:16:46 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o#6",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "What are the ICC pitch ratings and how does the system work?",
-      "description": "BBC Sport's Ask Me Anything team explains pitch ratings after the Lord's pitch was rated 'unsatisfactory' by ICC.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 09 Jun 2026 12:57:25 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
       "source": "BBC Sport"
     }
   ]
