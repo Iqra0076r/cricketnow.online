@@ -1,8 +1,16 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-09T14:00:30.977459+00:00",
+  "updatedAt": "2026-12-10T06:01:44.823898+00:00",
   "items": [
+    {
+      "title": "Bowlers shine but familiar errors hurt England in warm-up",
+      "description": "England dismiss a Cricket South Africa XI for 52 but familiar batting errors prevent further time in the middle on day one of their warm-up in Durban.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvze72kld87go?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 15:43:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvze72kld87go#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "Boos for Australia captain Cummins on Test return",
       "description": "Captain Pat Cummins is booed by parts of the Australian crowd in the first Test against New Zealand on his first appearance since the sandpapergate scandal reignited.",
@@ -17,6 +25,14 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 09 Dec 2026 06:34:19 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Test Match Special Podcast",
+      "description": "Glenn McGrath on Australia's bowling resources and we have reaction to play in Perth.",
+      "link": "https://www.bbc.co.uk/sounds/play/p0ps8kd8?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 08:09:00 GMT",
+      "guid": "https://www.bbc.co.uk/sounds/play/p0ps8kd8#0",
       "source": "BBC Sport"
     },
     {
@@ -40,7 +56,15 @@
       "description": "Jersey are beaten by 32 runs by Uganda in their latest ICC Cricket World Cup Qualifier Play-off match.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cw7725e5p1xno?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 09 Dec 2026 10:16:24 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw7725e5p1xno#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw7725e5p1xno#1",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Sussex appoint Haines as new red-ball captain",
+      "description": "Sussex appoint opening bat Tom Haines as their new captain for County Championship matches next season.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c60qj2x8d5y4o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 17:24:40 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c60qj2x8d5y4o#1",
       "source": "BBC Sport"
     },
     {
@@ -48,7 +72,7 @@
       "description": "Derbyshire sign South Africa batsman Connor Esterhuizen on a deal covering most of the 2027 season.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cqy4j211k0zeo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 09 Dec 2026 10:54:57 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqy4j211k0zeo#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqy4j211k0zeo#1",
       "source": "BBC Sport"
     },
     {
@@ -56,7 +80,7 @@
       "description": "Australian cricket continues to wrestle with the ghosts of sandpapergate as the team braces itself to be booed by their own fans, writes Henry Moeran.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cr8943l5q9geo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 08 Dec 2026 11:25:25 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cr8943l5q9geo#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cr8943l5q9geo#1",
       "source": "BBC Sport"
     },
     {
@@ -72,7 +96,7 @@
       "description": "Australia captain Pat Cummins believes the parties linked to the 2018 ball-tampering scandal might need to \"respectfully agree to disagree\" and \"move on\" following a month of renewed scrutiny.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmd61py889vzo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 08 Dec 2026 09:17:03 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmd61py889vzo#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmd61py889vzo#2",
       "source": "BBC Sport"
     },
     {
@@ -80,15 +104,7 @@
       "description": "Former England captain Heather Knight announces her retirement from cricket at the conclusion of the Women's Big Bash League, having retired from international duty earlier this year.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cqwy4w0jzvxvo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 07 Dec 2026 22:09:33 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqwy4w0jzvxvo#1",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Test Match Special Podcast",
-      "description": "Pat Cummins and Michael Vaughan speak before the first Australia vs New Zealand Test.",
-      "link": "https://www.bbc.co.uk/sounds/play/p0ps2w55?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 10:11:00 GMT",
-      "guid": "https://www.bbc.co.uk/sounds/play/p0ps2w55#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqwy4w0jzvxvo#2",
       "source": "BBC Sport"
     },
     {
@@ -96,7 +112,7 @@
       "description": "England's fastest female bowler on speed in the women's game, bowling fast, technique and those who threaten her crown.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c804w1ze2945o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 07 Dec 2026 10:01:04 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c804w1ze2945o#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c804w1ze2945o#2",
       "source": "BBC Sport"
     },
     {
@@ -124,35 +140,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "South Africa beat Bangladesh to sweep ODI series - scorecard",
-      "description": "Latest scorecard from the third one-day international between South Africa and Bangladesh at Cape Town.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237004?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237004#2",
-      "source": "BBC Sport"
-    },
-    {
       "title": "England 'asked cameras to look for 2017-18 Ashes ball-tampering'",
       "description": "England were \"absolutely convinced\" that Australia were ball-tampering during 2017-18 Ashes and asked camera crews to look for proof, says Paul Farbrace.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/ckq6ev4nzgqqo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 09:16:36 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckq6ev4nzgqqo#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Essex paceman Porter agrees contract extension",
-      "description": "Essex pace bowler Jamie Porter agrees a new long-term contract extension which will see him remain with the county until the end of the 2029 season.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cj752xpn94xvo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 04 Dec 2026 15:17:59 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cj752xpn94xvo#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "One-quarter of players say Tests most important format",
-      "description": "Only 26% professional cricketers around the world picked Test cricket as the most important format in a new survey by the global players union.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cklyew4z8w31o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 03 Dec 2026 12:03:04 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cklyew4z8w31o#2",
       "source": "BBC Sport"
     },
     {
@@ -207,7 +199,7 @@
       "title": "When is the next Ashes series?",
       "description": "Our Ask Me Anything team explore when the next Ashes series will be and what venues have been selected.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cql4dv4yxg9o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 06 Jan 2026 15:44:21 GMT",
+      "published": "Wed, 09 Dec 2026 14:14:15 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cql4dv4yxg9o#6",
       "source": "BBC Sport"
     },
@@ -241,6 +233,14 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Sep 2026 13:16:46 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o#6",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "What are the ICC pitch ratings and how does the system work?",
+      "description": "BBC Sport's Ask Me Anything team explains pitch ratings after the Lord's pitch was rated 'unsatisfactory' by ICC.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 09 Jun 2026 12:57:25 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
       "source": "BBC Sport"
     }
   ]
