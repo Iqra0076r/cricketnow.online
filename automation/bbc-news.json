@@ -1,14 +1,22 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-11T00:56:37.047635+00:00",
+  "updatedAt": "2026-12-11T17:26:56.241342+00:00",
   "items": [
     {
-      "title": "Boos turn to cheers for Cummins before NZ dig in",
-      "description": "Boos for Australia captain Pat Cummins turn to cheers against New Zealand before spinner Corey Rocchiccioli makes a crucial late intervention.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 10 Dec 2026 10:30:37 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro#0",
+      "title": "Cummins takes stunning catch but New Zealand in lead",
+      "description": "Captain Pat Cummins' spectacular catch removes centurion Henry Nicholls but Australia cannot deny New Zealand a first-innings lead in Perth.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c8wy50zxv9veo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 10:55:50 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c8wy50zxv9veo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "CSA Invitation XI v England - warm-up scorecard",
+      "description": "Latest scorecard as England face a CSA Invitation XI in a three-day warm-up.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242326?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242326#0",
       "source": "BBC Sport"
     },
     {
@@ -20,11 +28,19 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Hollioake leaves Kent to become Surrey head coach",
-      "description": "Surrey appoint former captain Adam Hollioake as their new head coach, months after he led Kent to promotion.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cm8x0g5r2zzvo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 10 Dec 2026 10:01:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cm8x0g5r2zzvo#0",
+      "title": "Surrey 'too big a pull' for Hollioake accepts Fulton",
+      "description": "Kent Director of Cricket David Fulton says club ready to 'ramp up' search for new head coach after 'disappointing' departure of Adam Hollioake to Surrey.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c6074yl78yr0o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 12:52:08 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6074yl78yr0o#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Boos turn to cheers for Cummins before NZ dig in",
+      "description": "Boos for Australia captain Pat Cummins turn to cheers against New Zealand before spinner Corey Rocchiccioli makes a crucial late intervention.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 10:30:37 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro#0",
       "source": "BBC Sport"
     },
     {
@@ -33,14 +49,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237005?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 10 Dec 2026 00:00:00 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237005#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "CSA Invitation XI v England - warm-up scorecard",
-      "description": "Latest scorecard as England face a CSA Invitation XI in a three-day warm-up.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242326?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242326#0",
       "source": "BBC Sport"
     },
     {
@@ -233,14 +241,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Sep 2026 13:16:46 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o#6",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "What are the ICC pitch ratings and how does the system work?",
-      "description": "BBC Sport's Ask Me Anything team explains pitch ratings after the Lord's pitch was rated 'unsatisfactory' by ICC.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 09 Jun 2026 12:57:25 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
       "source": "BBC Sport"
     }
   ]
