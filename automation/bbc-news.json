@@ -1,22 +1,22 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-11T17:26:56.241342+00:00",
+  "updatedAt": "2026-12-12T09:01:24.351497+00:00",
   "items": [
+    {
+      "title": "Duckett relishing 'fresh start' post Bazball",
+      "description": "England opener Ben Duckett is relishing a \"fresh start\" under new coach Stephen Fleming after acknowledging the Test side needed to evolve from the Bazball era.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cx7v2yv2gy1no?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 17:38:04 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cx7v2yv2gy1no#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "Cummins takes stunning catch but New Zealand in lead",
       "description": "Captain Pat Cummins' spectacular catch removes centurion Henry Nicholls but Australia cannot deny New Zealand a first-innings lead in Perth.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c8wy50zxv9veo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 11 Dec 2026 10:55:50 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c8wy50zxv9veo#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "CSA Invitation XI v England - warm-up scorecard",
-      "description": "Latest scorecard as England face a CSA Invitation XI in a three-day warm-up.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242326?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242326#0",
       "source": "BBC Sport"
     },
     {
@@ -56,7 +56,7 @@
       "description": "Pakistan cricketer Muhammad Rizwan claims a senior Pakistan police officer took his phone against his will at a London hotel after the Lord's Test against England in August.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cm8e01j70jw3o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 10 Dec 2026 06:14:18 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cm8e01j70jw3o#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cm8e01j70jw3o#1",
       "source": "BBC Sport"
     },
     {
@@ -84,19 +84,19 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Boos for Australia captain Cummins on Test return",
-      "description": "Captain Pat Cummins is booed by parts of the Australian crowd in the first Test against New Zealand on his first appearance since the sandpapergate scandal reignited.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvwy02kz20jko?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 10:38:24 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvwy02kz20jko#1",
-      "source": "BBC Sport"
-    },
-    {
       "title": "Test Match Special Podcast",
       "description": "Glenn McGrath on Australia's bowling resources and we have reaction to play in Perth.",
       "link": "https://www.bbc.co.uk/sounds/play/p0ps8kd8?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 09 Dec 2026 08:09:00 GMT",
       "guid": "https://www.bbc.co.uk/sounds/play/p0ps8kd8#1",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Boos for Australia captain Cummins on Test return",
+      "description": "Captain Pat Cummins is booed by parts of the Australian crowd in the first Test against New Zealand on his first appearance since the sandpapergate scandal reignited.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvwy02kz20jko?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 09 Dec 2026 10:38:24 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvwy02kz20jko#2",
       "source": "BBC Sport"
     },
     {
