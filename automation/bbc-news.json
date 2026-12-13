@@ -1,14 +1,30 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-13T01:42:48.874193+00:00",
+  "updatedAt": "2026-12-13T15:19:17.468838+00:00",
   "items": [
     {
-      "title": "Australia face battle to save first Test in Perth",
-      "description": "Australia face a battle to save the first Test against New Zealand after slipping to 185-4 - having conceded a 101-run first-innings lead on day four.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 12 Dec 2026 10:37:38 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo#0",
+      "title": "Australia grind out draw against New Zealand",
+      "description": "Australia captain Pat Cummins and wicketkeeper Alex Carey dig in against New Zealand, ensuring the home side come out of the first Test in Perth with a draw.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 09:01:28 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "India v Sri Lanka - first ODI scorecard",
+      "description": "Latest scorecard as India face Sri Lanka in the first one-day international in Visakhapatnam.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237262?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237262#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "South Africa v Bangladesh - third T20 scorecard",
+      "description": "Latest scorecard as South Africa face Bangladesh in the third T20 international in Centurion.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237007?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 13 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237007#0",
       "source": "BBC Sport"
     },
     {
@@ -17,6 +33,14 @@
       "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243216?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 12 Dec 2026 00:00:00 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243216#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Australia face battle to save first Test in Perth",
+      "description": "Australia face a battle to save the first Test against New Zealand after slipping to 185-4 - having conceded a 101-run first-innings lead on day four.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 10:37:38 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo#0",
       "source": "BBC Sport"
     },
     {
@@ -36,19 +60,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Cummins takes stunning catch but New Zealand in lead",
-      "description": "Captain Pat Cummins' spectacular catch removes centurion Henry Nicholls but Australia cannot deny New Zealand a first-innings lead in Perth.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c8wy50zxv9veo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 10:55:50 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c8wy50zxv9veo#0",
-      "source": "BBC Sport"
-    },
-    {
       "title": "Hosts Nepal beat Jersey by three wickets in World Cup qualifier",
       "description": "Jersey‘s hopes of reaching the final stage of qualifying for the 2027 Cricket World Cup suffer a blow after a three-wicket loss to hosts Nepal.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmx20j2j0qy4o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 12 Dec 2026 10:33:40 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmx20j2j0qy4o#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmx20j2j0qy4o#1",
       "source": "BBC Sport"
     },
     {
@@ -60,19 +76,19 @@
       "source": "BBC Sport"
     },
     {
+      "title": "Cummins takes stunning catch but New Zealand in lead",
+      "description": "Captain Pat Cummins' spectacular catch removes centurion Henry Nicholls but Australia cannot deny New Zealand a first-innings lead in Perth.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c8wy50zxv9veo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 11 Dec 2026 10:55:50 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c8wy50zxv9veo#1",
+      "source": "BBC Sport"
+    },
+    {
       "title": "England told to stay vigilant after armed robbery near hotel",
       "description": "England players are reminded to remain vigilant on their tour of South Africa following an armed robbery close to their team hotel.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 10 Dec 2026 19:02:36 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo#1",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Boos turn to cheers for Cummins before NZ dig in",
-      "description": "Boos for Australia captain Pat Cummins turn to cheers against New Zealand before spinner Corey Rocchiccioli makes a crucial late intervention.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 10 Dec 2026 10:30:37 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro#1",
       "source": "BBC Sport"
     },
     {
@@ -84,19 +100,27 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Skipper Bell-Drummond signs new Kent contract",
-      "description": "Kent captain Daniel Bell-Drummond signs a contract extension that keeps him at the county until at least the end of the 2028 season.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c39w9211px2xo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 10 Dec 2026 14:54:27 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c39w9211px2xo#1",
-      "source": "BBC Sport"
-    },
-    {
       "title": "How friends risked a house deposit on radio rights after sandpapergate",
       "description": "How three Australians bet a house deposit and an overheating mobile phone on a cricket series nobody else wanted in the aftermath of 'sandpapergate'.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 09 Dec 2026 06:34:19 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo#2",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Skipper Bell-Drummond signs new Kent contract",
+      "description": "Kent captain Daniel Bell-Drummond signs a contract extension that keeps him at the county until at least the end of the 2028 season.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c39w9211px2xo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 14:54:27 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c39w9211px2xo#2",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Boos turn to cheers for Cummins before NZ dig in",
+      "description": "Boos for Australia captain Pat Cummins turn to cheers against New Zealand before spinner Corey Rocchiccioli makes a crucial late intervention.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 10:30:37 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro#2",
       "source": "BBC Sport"
     },
     {
@@ -129,22 +153,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c60qj2x8d5y4o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 09 Dec 2026 17:24:40 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c60qj2x8d5y4o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Jersey suffer Uganda loss in World Cup qualifier",
-      "description": "Jersey are beaten by 32 runs by Uganda in their latest ICC Cricket World Cup Qualifier Play-off match.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cw7725e5p1xno?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 10:16:24 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw7725e5p1xno#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Derbyshire sign South Africa batsman Esterhuizen",
-      "description": "Derbyshire sign South Africa batsman Connor Esterhuizen on a deal covering most of the 2027 season.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cqy4j211k0zeo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 10:54:57 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqy4j211k0zeo#2",
       "source": "BBC Sport"
     },
     {
@@ -233,14 +241,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Sep 2026 13:16:46 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o#6",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "What are the ICC pitch ratings and how does the system work?",
-      "description": "BBC Sport's Ask Me Anything team explains pitch ratings after the Lord's pitch was rated 'unsatisfactory' by ICC.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 09 Jun 2026 12:57:25 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
       "source": "BBC Sport"
     }
   ]
