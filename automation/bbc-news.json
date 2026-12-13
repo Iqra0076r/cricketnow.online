@@ -1,14 +1,38 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-12T09:01:24.351497+00:00",
+  "updatedAt": "2026-12-13T01:42:48.874193+00:00",
   "items": [
+    {
+      "title": "Australia face battle to save first Test in Perth",
+      "description": "Australia face a battle to save the first Test against New Zealand after slipping to 185-4 - having conceded a 101-run first-innings lead on day four.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 10:37:38 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/crq8l97dgvkpo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Scorchers beat Renegades in Big Bash opener in Chennai - scorecard",
+      "description": "Latest scorecard as Melbourne Renegades face Perth Scorchers in the Big Bash League.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243216?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243216#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "Duckett relishing 'fresh start' post Bazball",
       "description": "England opener Ben Duckett is relishing a \"fresh start\" under new coach Stephen Fleming after acknowledging the Test side needed to evolve from the Bazball era.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cx7v2yv2gy1no?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 11 Dec 2026 17:38:04 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cx7v2yv2gy1no#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "All-rounder Taylor signs new Worcestershire deal",
+      "description": "Seam-bowling all-rounder Tom Taylor signs a new \"multi-year\" contract with Worcestershire through until 2029.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cw3dg3zr1j8go?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 19:10:35 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw3dg3zr1j8go#0",
       "source": "BBC Sport"
     },
     {
@@ -20,11 +44,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "England told to stay vigilant after armed robbery near hotel",
-      "description": "England players are reminded to remain vigilant on their tour of South Africa following an armed robbery close to their team hotel.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 10 Dec 2026 19:02:36 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo#0",
+      "title": "Hosts Nepal beat Jersey by three wickets in World Cup qualifier",
+      "description": "Jersey‘s hopes of reaching the final stage of qualifying for the 2027 Cricket World Cup suffer a blow after a three-wicket loss to hosts Nepal.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmx20j2j0qy4o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 12 Dec 2026 10:33:40 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmx20j2j0qy4o#0",
       "source": "BBC Sport"
     },
     {
@@ -32,7 +56,15 @@
       "description": "Kent Director of Cricket David Fulton says club ready to 'ramp up' search for new head coach after 'disappointing' departure of Adam Hollioake to Surrey.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c6074yl78yr0o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 11 Dec 2026 12:52:08 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6074yl78yr0o#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6074yl78yr0o#1",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "England told to stay vigilant after armed robbery near hotel",
+      "description": "England players are reminded to remain vigilant on their tour of South Africa following an armed robbery close to their team hotel.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 10 Dec 2026 19:02:36 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c94gnykyzj2xo#1",
       "source": "BBC Sport"
     },
     {
@@ -40,15 +72,7 @@
       "description": "Boos for Australia captain Pat Cummins turn to cheers against New Zealand before spinner Corey Rocchiccioli makes a crucial late intervention.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 10 Dec 2026 10:30:37 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "South Africa chase 209 to beat Bangladesh in first T20 - scorecard",
-      "description": "Latest scorecard as South Africa face Bangladesh in the first T20 international in Kimberley.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237005?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 10 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237005#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c65y1z04y4mro#1",
       "source": "BBC Sport"
     },
     {
@@ -72,23 +96,7 @@
       "description": "How three Australians bet a house deposit and an overheating mobile phone on a cricket series nobody else wanted in the aftermath of 'sandpapergate'.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 09 Dec 2026 06:34:19 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo#1",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Bowlers shine but familiar errors hurt England in warm-up",
-      "description": "England dismiss a Cricket South Africa XI for 52 but familiar batting errors prevent further time in the middle on day one of their warm-up in Durban.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvze72kld87go?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 15:43:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvze72kld87go#1",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Test Match Special Podcast",
-      "description": "Glenn McGrath on Australia's bowling resources and we have reaction to play in Perth.",
-      "link": "https://www.bbc.co.uk/sounds/play/p0ps8kd8?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 08:09:00 GMT",
-      "guid": "https://www.bbc.co.uk/sounds/play/p0ps8kd8#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo#2",
       "source": "BBC Sport"
     },
     {
@@ -137,22 +145,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cqy4j211k0zeo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 09 Dec 2026 10:54:57 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqy4j211k0zeo#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Sandpapergate may never be resolved - Cummins",
-      "description": "Australia captain Pat Cummins believes the parties linked to the 2018 ball-tampering scandal might need to \"respectfully agree to disagree\" and \"move on\" following a month of renewed scrutiny.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmd61py889vzo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 08 Dec 2026 09:17:03 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmd61py889vzo#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Former England captain Knight retires from cricket",
-      "description": "Former England captain Heather Knight announces her retirement from cricket at the conclusion of the Women's Big Bash League, having retired from international duty earlier this year.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cqwy4w0jzvxvo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 07 Dec 2026 22:09:33 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqwy4w0jzvxvo#2",
       "source": "BBC Sport"
     },
     {
@@ -241,6 +233,14 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Sep 2026 13:16:46 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o#6",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "What are the ICC pitch ratings and how does the system work?",
+      "description": "BBC Sport's Ask Me Anything team explains pitch ratings after the Lord's pitch was rated 'unsatisfactory' by ICC.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 09 Jun 2026 12:57:25 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
       "source": "BBC Sport"
     }
   ]
