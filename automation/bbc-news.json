@@ -1,7 +1,7 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-13T15:19:17.468838+00:00",
+  "updatedAt": "2026-12-14T05:59:41.464317+00:00",
   "items": [
     {
       "title": "Australia grind out draw against New Zealand",
@@ -12,19 +12,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "India v Sri Lanka - first ODI scorecard",
+      "title": "Sri Lanka beat India by six wickets - first ODI scorecard",
       "description": "Latest scorecard as India face Sri Lanka in the first one-day international in Visakhapatnam.",
       "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237262?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 13 Dec 2026 00:00:00 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237262#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "South Africa v Bangladesh - third T20 scorecard",
-      "description": "Latest scorecard as South Africa face Bangladesh in the third T20 international in Centurion.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237007?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 13 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237007#0",
       "source": "BBC Sport"
     },
     {
@@ -64,7 +56,7 @@
       "description": "Jersey‘s hopes of reaching the final stage of qualifying for the 2027 Cricket World Cup suffer a blow after a three-wicket loss to hosts Nepal.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmx20j2j0qy4o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 12 Dec 2026 10:33:40 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmx20j2j0qy4o#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmx20j2j0qy4o#0",
       "source": "BBC Sport"
     },
     {
@@ -241,6 +233,14 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Sep 2026 13:16:46 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o#6",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "What are the ICC pitch ratings and how does the system work?",
+      "description": "BBC Sport's Ask Me Anything team explains pitch ratings after the Lord's pitch was rated 'unsatisfactory' by ICC.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 09 Jun 2026 12:57:25 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
       "source": "BBC Sport"
     }
   ]
