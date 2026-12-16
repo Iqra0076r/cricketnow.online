@@ -1,8 +1,32 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-15T21:01:57.670183+00:00",
+  "updatedAt": "2026-12-16T09:40:17.964253+00:00",
   "items": [
+    {
+      "title": "Stokes signed & Pathirana breaks IPL auction record",
+      "description": "Ben Stokes is signed by Kolkata Knight Riders and Matheesha Pathirana becomes the record signing in an Indian Premier League auction.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 09:14:47 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Injuries decimate Australia & NZ for second Test",
+      "description": "Injuries decimate Australia and New Zealand with four key bowlers ruled out of second Test in Adelaide",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 09:13:43 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "India v Sri Lanka - second ODI scorecard",
+      "description": "Latest scorecard as India face Sri Lanka in the second one-day international in Bengaluru.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237263?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237263#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "Root 'grateful' for grandfather's influence",
       "description": "England captain Joe Root says he is “incredibly grateful” for the influence his grandfather Don had on his career, following his death earlier this week.",
@@ -32,7 +56,7 @@
       "description": "Lancashire appoint all-rounder George Balderson as their captain for the County Championship after James Anderson was released.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cr894z7el9vgo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 11:21:37 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cr894z7el9vgo#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cr894z7el9vgo#1",
       "source": "BBC Sport"
     },
     {
@@ -40,7 +64,7 @@
       "description": "Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in contention to play in the Test series opener against South Africa.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 13:55:25 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo#1",
       "source": "BBC Sport"
     },
     {
@@ -48,7 +72,7 @@
       "description": "England fast bowler Lauren Filer extends her contract with Durham until the end of the 2029 season.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cx4gnqyedemeo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 17:34:13 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cx4gnqyedemeo#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cx4gnqyedemeo#1",
       "source": "BBC Sport"
     },
     {
@@ -56,7 +80,7 @@
       "description": "Afghanistan players could be blocked from playing in domestic English competitions in response to the England and Wales Cricket Board’s stance on the Afghanistan Premier League.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmkgd8944q59o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 14:28:57 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmkgd8944q59o#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmkgd8944q59o#1",
       "source": "BBC Sport"
     },
     {
@@ -72,15 +96,7 @@
       "description": "Nottinghamshire assistant Paul Franks is the Welsh county's replacement as head coach after Richard Dawson left to join England.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/ckn90wzwneqyo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 11:00:23 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckn90wzwneqyo#1",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Sydney Sixers overpower Brisbane Heat - Big Bash scorecard",
-      "description": "Latest scorecard as Brisbane Heat face Sydney Sixers in the Big Bash League.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243249?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243249#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckn90wzwneqyo#2",
       "source": "BBC Sport"
     },
     {
@@ -88,7 +104,7 @@
       "description": "Jersey suffer another defeat in their ICC Cricket World Cup Qualifier Play-off campaign as they lose by six wickets to leaders Namibia.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cw99ed3739dko?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 08:41:35 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw99ed3739dko#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw99ed3739dko#2",
       "source": "BBC Sport"
     },
     {
@@ -96,7 +112,7 @@
       "description": "Australia captain Pat Cummins and wicketkeeper Alex Carey dig in against New Zealand, ensuring the home side come out of the first Test in Perth with a draw.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 13 Dec 2026 09:01:28 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o#2",
       "source": "BBC Sport"
     },
     {
@@ -108,35 +124,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Duckett relishing 'fresh start' post Bazball",
-      "description": "England opener Ben Duckett is relishing a \"fresh start\" under new coach Stephen Fleming after acknowledging the Test side needed to evolve from the Bazball era.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cx7v2yv2gy1no?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 17:38:04 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cx7v2yv2gy1no#2",
-      "source": "BBC Sport"
-    },
-    {
       "title": "Hosts Nepal beat Jersey by three wickets in World Cup qualifier",
       "description": "Jersey‘s hopes of reaching the final stage of qualifying for the 2027 Cricket World Cup suffer a blow after a three-wicket loss to hosts Nepal.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmx20j2j0qy4o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 12 Dec 2026 10:33:40 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmx20j2j0qy4o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Surrey 'too big a pull' for Hollioake accepts Fulton",
-      "description": "Kent Director of Cricket David Fulton says club ready to 'ramp up' search for new head coach after 'disappointing' departure of Adam Hollioake to Surrey.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c6074yl78yr0o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 12:52:08 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6074yl78yr0o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Cummins takes stunning catch but New Zealand in lead",
-      "description": "Captain Pat Cummins' spectacular catch removes centurion Henry Nicholls but Australia cannot deny New Zealand a first-innings lead in Perth.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c8wy50zxv9veo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 11 Dec 2026 10:55:50 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c8wy50zxv9veo#2",
       "source": "BBC Sport"
     },
     {
@@ -241,6 +233,14 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Sep 2026 13:16:46 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o#6",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "What are the ICC pitch ratings and how does the system work?",
+      "description": "BBC Sport's Ask Me Anything team explains pitch ratings after the Lord's pitch was rated 'unsatisfactory' by ICC.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 09 Jun 2026 12:57:25 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
       "source": "BBC Sport"
     }
   ]
