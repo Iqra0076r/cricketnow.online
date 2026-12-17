@@ -1,7 +1,7 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-16T19:44:16.519474+00:00",
+  "updatedAt": "2026-12-17T01:14:02.967228+00:00",
   "items": [
     {
       "title": "After slow revolution, England run the Bullring",
@@ -28,6 +28,14 @@
       "source": "BBC Sport"
     },
     {
+      "title": "Australia v New Zealand - second Test scorecard",
+      "description": "Latest scorecard as Australia face New Zealand in the second Test in Adelaide.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237190?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237190#0",
+      "source": "BBC Sport"
+    },
+    {
       "title": "Injuries decimate Australia & NZ for second Test",
       "description": "Injuries decimate Australia and New Zealand with four key bowlers ruled out of second Test in Adelaide",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo?at_medium=RSS&at_campaign=rss",
@@ -44,27 +52,19 @@
       "source": "BBC Sport"
     },
     {
-      "title": "South Africa all-rounder Mulder to return to Essex",
-      "description": "South Africa all-rounder Wiaan Mulder signs a deal to play for Essex in all formats next season.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmpdwg01yn68o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 15:50:24 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmpdwg01yn68o#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "India v Sri Lanka - second ODI scorecard",
-      "description": "Latest scorecard as India face Sri Lanka in the second one-day international in Bengaluru.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237263?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237263#0",
-      "source": "BBC Sport"
-    },
-    {
       "title": "Stokes makes Strikers debut in win over Thunder - Big Bash scorecard",
       "description": "Latest scorecard as Sydney Thunder face Adelaide Strikers in the Big Bash League.",
       "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243250?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 00:00:00 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243250#1",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "South Africa all-rounder Mulder to return to Essex",
+      "description": "South Africa all-rounder Wiaan Mulder signs a deal to play for Essex in all formats next season.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmpdwg01yn68o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 15:50:24 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmpdwg01yn68o#1",
       "source": "BBC Sport"
     },
     {
@@ -92,19 +92,19 @@
       "source": "BBC Sport"
     },
     {
-      "title": "PSL's big-money offers have 'rocked foundations' - Fleming",
-      "description": "England Test coach Stephen Fleming says \"the foundations have been rocked\" by big-money offers to players from the Pakistan Super League (PSL) – including to Harry Brook.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 12:06:46 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o#1",
-      "source": "BBC Sport"
-    },
-    {
       "title": "Battles England must win to have any chance of beating SA",
       "description": "The key battles England must overcome to stand any chance in their difficult task of another Test series win in South Africa.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 07:32:21 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo#2",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "PSL's big-money offers have 'rocked foundations' - Fleming",
+      "description": "England Test coach Stephen Fleming says \"the foundations have been rocked\" by big-money offers to players from the Pakistan Super League (PSL) – including to Harry Brook.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 15 Dec 2026 12:06:46 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o#2",
       "source": "BBC Sport"
     },
     {
@@ -129,14 +129,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cr894z7el9vgo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 11:21:37 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cr894z7el9vgo#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Carse recalled and in contention for first Test",
-      "description": "Brydon Carse is recalled to the England squad for the first time since an incident outside a Derby nightclub and is in contention to play in the Test series opener against South Africa.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 13:55:25 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw074l53g5plo#2",
       "source": "BBC Sport"
     },
     {
@@ -241,6 +233,14 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Sep 2026 13:16:46 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o#6",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "What are the ICC pitch ratings and how does the system work?",
+      "description": "BBC Sport's Ask Me Anything team explains pitch ratings after the Lord's pitch was rated 'unsatisfactory' by ICC.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 09 Jun 2026 12:57:25 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
       "source": "BBC Sport"
     }
   ]
