@@ -1,8 +1,16 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-17T01:14:02.967228+00:00",
+  "updatedAt": "2026-12-17T07:57:12.307498+00:00",
   "items": [
+    {
+      "title": "Smith out of first Test with illness, Tribe debuts",
+      "description": "Jamie Smith is dramatically ruled out on the morning of England’s first Test against South Africa, handing a debut to Glamorgan’s Asa Tribe.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c83vggwg2x9ro?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 07:11:59 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c83vggwg2x9ro#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "After slow revolution, England run the Bullring",
       "description": "A year in the making, England's new era could not face a tougher start than reigning world champions South Africa at the intimidating Wanderers, writes Stephan Shemilt.",
@@ -28,14 +36,6 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Australia v New Zealand - second Test scorecard",
-      "description": "Latest scorecard as Australia face New Zealand in the second Test in Adelaide.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237190?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237190#0",
-      "source": "BBC Sport"
-    },
-    {
       "title": "Injuries decimate Australia & NZ for second Test",
       "description": "Injuries decimate Australia and New Zealand with four key bowlers ruled out of second Test in Adelaide",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo?at_medium=RSS&at_campaign=rss",
@@ -48,15 +48,7 @@
       "description": "Reigning Women's Cricket World Cup champions India will play two white-ball series in Ireland next summer.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c8wy595qvx4zo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 18:12:38 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c8wy595qvx4zo#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Stokes makes Strikers debut in win over Thunder - Big Bash scorecard",
-      "description": "Latest scorecard as Sydney Thunder face Adelaide Strikers in the Big Bash League.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243250?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243250#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c8wy595qvx4zo#1",
       "source": "BBC Sport"
     },
     {
@@ -92,19 +84,19 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Battles England must win to have any chance of beating SA",
-      "description": "The key battles England must overcome to stand any chance in their difficult task of another Test series win in South Africa.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 07:32:21 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo#2",
-      "source": "BBC Sport"
-    },
-    {
       "title": "PSL's big-money offers have 'rocked foundations' - Fleming",
       "description": "England Test coach Stephen Fleming says \"the foundations have been rocked\" by big-money offers to players from the Pakistan Super League (PSL) – including to Harry Brook.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 12:06:46 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o#2",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Battles England must win to have any chance of beating SA",
+      "description": "The key battles England must overcome to stand any chance in their difficult task of another Test series win in South Africa.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 14 Dec 2026 07:32:21 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo#2",
       "source": "BBC Sport"
     },
     {
@@ -137,14 +129,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmkgd8944q59o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 14 Dec 2026 14:28:57 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmkgd8944q59o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "How friends risked a house deposit on radio rights after sandpapergate",
-      "description": "How three Australians bet a house deposit and an overheating mobile phone on a cricket series nobody else wanted in the aftermath of 'sandpapergate'.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Dec 2026 06:34:19 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/credqw42l32wo#2",
       "source": "BBC Sport"
     },
     {
