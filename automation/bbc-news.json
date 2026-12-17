@@ -1,8 +1,48 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-17T07:57:12.307498+00:00",
+  "updatedAt": "2026-12-17T14:52:06.882651+00:00",
   "items": [
+    {
+      "title": "Talksport apologises for Nicholas' suicide remark",
+      "description": "Talksport apologises after commentator Mark Nicholas makes a reference to suicide on the opening day of England's first Test in South Africa.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 13:17:53 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Who is England's new batter Asa Tribe?",
+      "description": "Asa Tribe is the first Glamorgan player since Simon Jones in 2005 to win an England Test cap.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/crn4kkjgej1xo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 10:50:41 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/crn4kkjgej1xo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "New Zealand make good start against Australia - second Test scorecard",
+      "description": "Latest scorecard as Australia face New Zealand in the second Test in Adelaide.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237190?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237190#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Big-money signings are sustainable, says CEO - what's going on at PSL?",
+      "description": "The Pakistan Super League's chief executive tells BBC Sport its big-money signings are sustainable - and are part of a plan to be biggest league in the world.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 08:47:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Head coach Alleyne leaves Gloucestershire",
+      "description": "Head coach Mark Alleyne has left Gloucestershire after three years in the role.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cqgm3pggye71o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 09:38:21 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqgm3pggye71o#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "Smith out of first Test with illness, Tribe debuts",
       "description": "Jamie Smith is dramatically ruled out on the morning of England’s first Test against South Africa, handing a debut to Glamorgan’s Asa Tribe.",
@@ -12,19 +52,35 @@
       "source": "BBC Sport"
     },
     {
+      "title": "Stumped",
+      "description": "Pathirana, Stokes, Baker, Marsh and Fraser-McGurk secure big money moves",
+      "link": "https://www.bbc.co.uk/sounds/play/w3ct99gc?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 13:36:00 GMT",
+      "guid": "https://www.bbc.co.uk/sounds/play/w3ct99gc#1",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Heat beat Hurricanes in final over - Big Bash scorecard",
+      "description": "Latest scorecard as Hobart Hurricanes face Brisbane Heat in the Big Bash League.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243251?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243251#1",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Jersey impress in World Cup qualifying win over Canada",
+      "description": "Jersey put in one of their most impressive international displays as they beat Canada by 47 runs in their penultimate ICC Cricket World Cup Qualifier Play-off match.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c34gnnre8rpzo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 09:44:33 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c34gnnre8rpzo#1",
+      "source": "BBC Sport"
+    },
+    {
       "title": "After slow revolution, England run the Bullring",
       "description": "A year in the making, England's new era could not face a tougher start than reigning world champions South Africa at the intimidating Wanderers, writes Stephan Shemilt.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2j6j0mnzgo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 17:30:54 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c9m2j6j0mnzgo#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Batter McKinney ruled out of England tour",
-      "description": "England batter Ben McKinney is ruled out of the tour of South Africa because of a broken finger, with Asa Tribe replacing him.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 15:26:19 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c9m2j6j0mnzgo#1",
       "source": "BBC Sport"
     },
     {
@@ -32,7 +88,15 @@
       "description": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 09:14:47 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo#1",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Batter McKinney ruled out of England tour",
+      "description": "England batter Ben McKinney is ruled out of the tour of South Africa because of a broken finger, with Asa Tribe replacing him.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 16 Dec 2026 15:26:19 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o#2",
       "source": "BBC Sport"
     },
     {
@@ -40,7 +104,7 @@
       "description": "Injuries decimate Australia and New Zealand with four key bowlers ruled out of second Test in Adelaide",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 09:13:43 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6kg7lkv77mpo#2",
       "source": "BBC Sport"
     },
     {
@@ -48,7 +112,7 @@
       "description": "Reigning Women's Cricket World Cup champions India will play two white-ball series in Ireland next summer.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c8wy595qvx4zo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 18:12:38 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c8wy595qvx4zo#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c8wy595qvx4zo#2",
       "source": "BBC Sport"
     },
     {
@@ -56,7 +120,7 @@
       "description": "South Africa all-rounder Wiaan Mulder signs a deal to play for Essex in all formats next season.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmpdwg01yn68o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 15:50:24 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmpdwg01yn68o#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmpdwg01yn68o#2",
       "source": "BBC Sport"
     },
     {
@@ -64,7 +128,7 @@
       "description": "Surrey re-sign twice-capped Australia batter Kurtis Patterson for the 2027 County Championship campaign.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cm0rkld0y9llo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 12:12:05 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cm0rkld0y9llo#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cm0rkld0y9llo#2",
       "source": "BBC Sport"
     },
     {
@@ -72,7 +136,7 @@
       "description": "Lancashire wicketkeeper-batter Joe Moores signs a new deal to remain with the Red Rose until the end of 2028.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c54gn17nxj04o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 16 Dec 2026 15:11:27 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c54gn17nxj04o#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c54gn17nxj04o#2",
       "source": "BBC Sport"
     },
     {
@@ -80,55 +144,7 @@
       "description": "England captain Joe Root says he is “incredibly grateful” for the influence his grandfather Don had on his career, following his death earlier this week.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 15 Dec 2026 17:43:09 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo#1",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "PSL's big-money offers have 'rocked foundations' - Fleming",
-      "description": "England Test coach Stephen Fleming says \"the foundations have been rocked\" by big-money offers to players from the Pakistan Super League (PSL) – including to Harry Brook.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 12:06:46 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmy863p65j97o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Battles England must win to have any chance of beating SA",
-      "description": "The key battles England must overcome to stand any chance in their difficult task of another Test series win in South Africa.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 07:32:21 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cr62p1g19n0jo#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Ex-England batter Trott appointed Bangladesh coach",
-      "description": "Bangladesh name former England batter Jonathan Trott, who left his role with England Lions after three months, as their head coach.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cwx2e8lkk5v2o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 08:15:45 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cwx2e8lkk5v2o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Derbyshire sign all-rounder Potgieter for T20 Blast",
-      "description": "Derbyshire sign all-rounder Delano Potgieter for next season's T20 Blast campaign.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cm4gn1veedeyo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 14:00:27 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cm4gn1veedeyo#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Lancs appoint Balderson & Livingstone as captains",
-      "description": "Lancashire appoint all-rounder George Balderson as their captain for the County Championship after James Anderson was released.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cr894z7el9vgo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 11:21:37 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cr894z7el9vgo#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Afghan players may be barred from English cricket",
-      "description": "Afghanistan players could be blocked from playing in domestic English competitions in response to the England and Wales Cricket Board’s stance on the Afghanistan Premier League.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmkgd8944q59o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 14 Dec 2026 14:28:57 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmkgd8944q59o#2",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmd71qg7yj8vo#2",
       "source": "BBC Sport"
     },
     {
@@ -199,7 +215,7 @@
       "title": "Which England player has had the most Test team-mates?",
       "description": "BBC Sport looks at which England cricketers have played with the highest number of different team-mates in their Test careers",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c980y7n38qro?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 09 Sep 2026 11:27:50 GMT",
+      "published": "Thu, 17 Dec 2026 10:42:11 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c980y7n38qro#6",
       "source": "BBC Sport"
     },
@@ -207,7 +223,7 @@
       "title": "Who has played the most career Test matches?",
       "description": "Joe Root will move up the list of all-time Test appearances when England face Pakistan at Edgbaston",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cy5zk6r5p6po?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 15 Dec 2026 14:46:33 GMT",
+      "published": "Thu, 17 Dec 2026 11:56:22 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cy5zk6r5p6po#6",
       "source": "BBC Sport"
     },
