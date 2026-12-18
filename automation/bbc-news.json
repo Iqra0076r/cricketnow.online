@@ -1,8 +1,40 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-18T14:34:29.856679+00:00",
+  "updatedAt": "2026-12-18T20:15:22.730309+00:00",
   "items": [
+    {
+      "title": "A day later, England show glimpses of new era",
+      "description": "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 19:41:25 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Superb England take charge of first Test in SA",
+      "description": "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 15:48:04 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Test Match Special Podcast",
+      "description": "Sonny Baker reacts to his electrifying spell at The Wanderers against South Africa.",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pv1m2y?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 17:12:00 GMT",
+      "guid": "https://www.bbc.co.uk/sounds/play/p0pv1m2y#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Middlesex & Cornish guilty of conduct breaches against female staff",
+      "description": "Middlesex and former club chief executive Andrew Cornish are found guilty of ECB conduct breaches towards female staff.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 17:41:19 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "Australia rally after early New Zealand wickets - second Test scorecard",
       "description": "Latest scorecard as Australia face New Zealand in the second Test in Adelaide.",
@@ -20,11 +52,19 @@
       "source": "BBC Sport"
     },
     {
+      "title": "Leicestershire sign paceman Fisher for T20 Blast",
+      "description": "Leicestershire sign New Zealand fast bowler Matthew Fisher as an overseas player for next season's T20 Blast.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cw30gggy066do?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 11:18:08 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw30gggy066do#1",
+      "source": "BBC Sport"
+    },
+    {
       "title": "Nortje derails England's solid start to Fleming era",
       "description": "England’s promising start to the reign of coach Stephen Fleming is derailed by a thunderous spell from South Africa’s Anrich Nortje and mistakes out of the Bazball era on the first day of the first Test.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 15:43:03 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o#1",
       "source": "BBC Sport"
     },
     {
@@ -32,15 +72,7 @@
       "description": "Talksport commentator Mark Nicholas apologises after making a reference to suicide on the opening day of England's first Test in South Africa.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 22:05:43 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Leicestershire sign paceman Fisher for T20 Blast",
-      "description": "Leicestershire sign New Zealand fast bowler Matthew Fisher as an overseas player for next season's T20 Blast.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cw30gggy066do?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 11:18:08 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw30gggy066do#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o#1",
       "source": "BBC Sport"
     },
     {
@@ -60,27 +92,19 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Ireland name squad for historic tour of Pakistan",
-      "description": "Tim Tector and Stephen Doheny are named in Ireland's 15-man squad for the historic tour of Pakistan in January.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c60qjjpp8elxo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 17:01:50 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c60qjjpp8elxo#1",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Nortje nicks England wickets in Proteas fightback",
-      "description": "Asa Tribe reacts to his 50 on his Test debut, despite only just being added to the squad.",
-      "link": "https://www.bbc.co.uk/sounds/play/p0pttywr?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 17:27:00 GMT",
-      "guid": "https://www.bbc.co.uk/sounds/play/p0pttywr#1",
-      "source": "BBC Sport"
-    },
-    {
       "title": "Two brothers, two international 50s, one proud dad",
       "description": "BBC Sport meets Mark Tribe, whose sons Asa and Zak scored 50s for Jersey and England on the same day.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cq0l33kpxejlo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 14:59:17 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq0l33kpxejlo#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq0l33kpxejlo#2",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Ireland name squad for historic tour of Pakistan",
+      "description": "Tim Tector and Stephen Doheny are named in Ireland's 15-man squad for the historic tour of Pakistan in January.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c60qjjpp8elxo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 17:01:50 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c60qjjpp8elxo#2",
       "source": "BBC Sport"
     },
     {
@@ -116,14 +140,6 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Smith out of first Test with illness, Tribe debuts",
-      "description": "Jamie Smith is dramatically ruled out on the morning of England’s first Test against South Africa, handing a debut to Glamorgan’s Asa Tribe.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c83vggwg2x9ro?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 07:11:59 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c83vggwg2x9ro#2",
-      "source": "BBC Sport"
-    },
-    {
       "title": "Briggs replaces Mills as Sussex's T20 captain",
       "description": "Tymal Mills steps down as Sussex's T20 captain and is replaced by Danny Briggs.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/ckm2mm88lm7no?at_medium=RSS&at_campaign=rss",
@@ -137,6 +153,14 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/crvg22qz6ey0o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 15:42:59 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/crvg22qz6ey0o#2",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Nortje nicks England wickets in Proteas fightback",
+      "description": "Asa Tribe reacts to his 50 on his Test debut, despite only just being added to the squad.",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pttywr?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 17:27:00 GMT",
+      "guid": "https://www.bbc.co.uk/sounds/play/p0pttywr#4",
       "source": "BBC Sport"
     },
     {
@@ -169,14 +193,6 @@
       "link": "https://www.bbc.co.uk/sounds/play/p0pnlrq2?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 18 Nov 2026 12:24:00 GMT",
       "guid": "https://www.bbc.co.uk/sounds/play/p0pnlrq2#4",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Test Match Special Podcast",
-      "description": "Reaction from Michael Vaughan and Tom Banton as England draw level in the ODI series.",
-      "link": "https://www.bbc.co.uk/sounds/play/p0pn4jxf?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 15 Nov 2026 12:33:00 GMT",
-      "guid": "https://www.bbc.co.uk/sounds/play/p0pn4jxf#4",
       "source": "BBC Sport"
     },
     {
@@ -225,22 +241,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Sep 2026 13:16:46 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o#6",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "What are the ICC pitch ratings and how does the system work?",
-      "description": "BBC Sport's Ask Me Anything team explains pitch ratings after the Lord's pitch was rated 'unsatisfactory' by ICC.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 09 Jun 2026 12:57:25 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Steven Spielberg's jaw-dropping shark classic",
-      "description": "You'll never go in the water again... Steven Spielberg's iconic blockbuster with bite",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m002p1mb?at_mid=UMAbG2lMNF&at_campaign=Jaws&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002p1mb&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Jaws&at_bbc_team=BBC&at_creation=Film",
-      "published": "Sun, 13 Dec 2026 23:00:13 GMT",
-      "guid": "https://www.bbc.co.uk/iplayer/episode/m002p1mb?at_mid=UMAbG2lMNF&at_campaign=Jaws&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002p1mb&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Jaws&at_bbc_team=BBC&at_creation=Film#7",
       "source": "BBC Sport"
     }
   ]
