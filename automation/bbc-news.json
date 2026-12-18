@@ -1,7 +1,7 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-17T20:11:56.592154+00:00",
+  "updatedAt": "2026-12-18T01:07:31.040936+00:00",
   "items": [
     {
       "title": "How debutant Tribe seized the day in the Bullring",
@@ -20,7 +20,7 @@
       "source": "BBC Sport"
     },
     {
-      "title": "ECB announce new framework to protect county game",
+      "title": "ECB announces new framework to protect county game",
       "description": "The ECB introduces a new financial framework designed to protect the long-term health of county cricket.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 18:56:35 GMT",
@@ -36,10 +36,10 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Talksport apologises for Nicholas' suicide remark",
-      "description": "Talksport apologises after commentator Mark Nicholas makes a reference to suicide on the opening day of England's first Test in South Africa.",
+      "title": "Talksport commentator Nicholas apologises for suicide remark",
+      "description": "Talksport commentator Mark Nicholas apologises after making a reference to suicide on the opening day of England's first Test in South Africa.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 13:17:53 GMT",
+      "published": "Thu, 17 Dec 2026 22:05:43 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o#0",
       "source": "BBC Sport"
     },
@@ -49,14 +49,6 @@
       "link": "https://www.bbc.co.uk/sounds/play/p0pttywr?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 17:27:00 GMT",
       "guid": "https://www.bbc.co.uk/sounds/play/p0pttywr#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "New Zealand make good start against Australia - second Test scorecard",
-      "description": "Latest scorecard as Australia face New Zealand in the second Test in Adelaide.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237190?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237190#0",
       "source": "BBC Sport"
     },
     {
