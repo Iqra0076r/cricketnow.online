@@ -1,8 +1,16 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-18T07:35:44.898150+00:00",
+  "updatedAt": "2026-12-18T14:34:29.856679+00:00",
   "items": [
+    {
+      "title": "Australia rally after early New Zealand wickets - second Test scorecard",
+      "description": "Latest scorecard as Australia face New Zealand in the second Test in Adelaide.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237190?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237190#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "How debutant Tribe seized the day in the Bullring",
       "description": "In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test debut - this is how he seized the day in Johannesburg.",
@@ -20,22 +28,6 @@
       "source": "BBC Sport"
     },
     {
-      "title": "ECB announces new framework to protect county game",
-      "description": "The ECB introduces a new financial framework designed to protect the long-term health of county cricket.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 18:56:35 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Ireland name squad for historic tour of Pakistan",
-      "description": "Tim Tector and Stephen Doheny are named in Ireland's 15-man squad for the historic tour of Pakistan in January.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c60qjjpp8elxo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 17:01:50 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c60qjjpp8elxo#0",
-      "source": "BBC Sport"
-    },
-    {
       "title": "Talksport commentator Nicholas apologises for suicide remark",
       "description": "Talksport commentator Mark Nicholas apologises after making a reference to suicide on the opening day of England's first Test in South Africa.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss",
@@ -44,11 +36,19 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Nortje nicks England wickets in Proteas fightback",
-      "description": "Asa Tribe reacts to his 50 on his Test debut, despite only just being added to the squad.",
-      "link": "https://www.bbc.co.uk/sounds/play/p0pttywr?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 17:27:00 GMT",
-      "guid": "https://www.bbc.co.uk/sounds/play/p0pttywr#0",
+      "title": "Leicestershire sign paceman Fisher for T20 Blast",
+      "description": "Leicestershire sign New Zealand fast bowler Matthew Fisher as an overseas player for next season's T20 Blast.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cw30gggy066do?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 11:18:08 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw30gggy066do#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "ECB announces new framework to protect county game",
+      "description": "The ECB introduces a new financial framework designed to protect the long-term health of county cricket.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 18:56:35 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o#1",
       "source": "BBC Sport"
     },
     {
@@ -57,6 +57,22 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 08:47:00 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo#1",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Ireland name squad for historic tour of Pakistan",
+      "description": "Tim Tector and Stephen Doheny are named in Ireland's 15-man squad for the historic tour of Pakistan in January.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c60qjjpp8elxo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 17:01:50 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c60qjjpp8elxo#1",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Nortje nicks England wickets in Proteas fightback",
+      "description": "Asa Tribe reacts to his 50 on his Test debut, despite only just being added to the squad.",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pttywr?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 17:27:00 GMT",
+      "guid": "https://www.bbc.co.uk/sounds/play/p0pttywr#1",
       "source": "BBC Sport"
     },
     {
@@ -72,15 +88,7 @@
       "description": "Head coach Mark Alleyne has left Gloucestershire after three years in the role.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cqgm3pggye71o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 09:38:21 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqgm3pggye71o#1",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Captain Balderson out to restore Lancashire grit",
-      "description": "New Lancashire captain George Balderson wants to tap into past successes to spark a Red Rose revival in 2027.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cwm2mm815m3zo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 15:59:04 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cwm2mm815m3zo#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqgm3pggye71o#2",
       "source": "BBC Sport"
     },
     {
@@ -89,6 +97,14 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c34gnnre8rpzo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 09:44:33 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c34gnnre8rpzo#2",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Captain Balderson out to restore Lancashire grit",
+      "description": "New Lancashire captain George Balderson wants to tap into past successes to spark a Red Rose revival in 2027.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cwm2mm815m3zo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 15:59:04 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cwm2mm815m3zo#2",
       "source": "BBC Sport"
     },
     {
@@ -121,22 +137,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/crvg22qz6ey0o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 15:42:59 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/crvg22qz6ey0o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Baker becomes IPL's most expensive England player & Stokes returns",
-      "description": "Sonny Baker becomes the most expensive England player in Indian Premier League history as Ben Stokes is signed by Kolkata Knight Riders.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 09:14:47 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmz9d824x33vo#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Batter McKinney ruled out of England tour",
-      "description": "England batter Ben McKinney is ruled out of the tour of South Africa because of a broken finger, with Asa Tribe replacing him.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 16 Dec 2026 15:26:19 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cm9q8zzwpg18o#2",
       "source": "BBC Sport"
     },
     {
@@ -233,6 +233,14 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 09 Jun 2026 12:57:25 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Steven Spielberg's jaw-dropping shark classic",
+      "description": "You'll never go in the water again... Steven Spielberg's iconic blockbuster with bite",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m002p1mb?at_mid=UMAbG2lMNF&at_campaign=Jaws&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002p1mb&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Jaws&at_bbc_team=BBC&at_creation=Film",
+      "published": "Sun, 13 Dec 2026 23:00:13 GMT",
+      "guid": "https://www.bbc.co.uk/iplayer/episode/m002p1mb?at_mid=UMAbG2lMNF&at_campaign=Jaws&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002p1mb&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Jaws&at_bbc_team=BBC&at_creation=Film#7",
       "source": "BBC Sport"
     }
   ]
