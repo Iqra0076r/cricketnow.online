@@ -1,7 +1,7 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-19T00:58:41.954831+00:00",
+  "updatedAt": "2026-12-19T07:17:07.926629+00:00",
   "items": [
     {
       "title": "A day later, England show glimpses of new era",
@@ -20,14 +20,6 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Test Match Special Podcast",
-      "description": "Sonny Baker reacts to his electrifying spell at The Wanderers against South Africa.",
-      "link": "https://www.bbc.co.uk/sounds/play/p0pv1m2y?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 17:12:00 GMT",
-      "guid": "https://www.bbc.co.uk/sounds/play/p0pv1m2y#0",
-      "source": "BBC Sport"
-    },
-    {
       "title": "Middlesex & Cornish guilty of conduct breaches against female staff",
       "description": "Middlesex and former club chief executive Andrew Cornish are found guilty of ECB conduct breaches towards female staff.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o?at_medium=RSS&at_campaign=rss",
@@ -36,11 +28,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "How debutant Tribe seized the day in the Bullring",
-      "description": "In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test debut - this is how he seized the day in Johannesburg.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 19:32:40 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo#0",
+      "title": "Test Match Special Podcast",
+      "description": "Sonny Baker reacts to his electrifying spell at The Wanderers against South Africa.",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pv1m2y?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 17:12:00 GMT",
+      "guid": "https://www.bbc.co.uk/sounds/play/p0pv1m2y#0",
       "source": "BBC Sport"
     },
     {
@@ -48,15 +40,7 @@
       "description": "Leicestershire sign New Zealand fast bowler Matthew Fisher as an overseas player for next season's T20 Blast.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cw30gggy066do?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 11:18:08 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw30gggy066do#1",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Nortje derails England's solid start to Fleming era",
-      "description": "England’s promising start to the reign of coach Stephen Fleming is derailed by a thunderous spell from South Africa’s Anrich Nortje and mistakes out of the Bazball era on the first day of the first Test.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 15:43:03 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw30gggy066do#0",
       "source": "BBC Sport"
     },
     {
@@ -65,6 +49,22 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 22:05:43 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o#1",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "How debutant Tribe seized the day in the Bullring",
+      "description": "In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test debut - this is how he seized the day in Johannesburg.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 19:32:40 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo#1",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Nortje derails England's solid start to Fleming era",
+      "description": "England’s promising start to the reign of coach Stephen Fleming is derailed by a thunderous spell from South Africa’s Anrich Nortje and mistakes out of the Bazball era on the first day of the first Test.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 17 Dec 2026 15:43:03 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o#1",
       "source": "BBC Sport"
     },
     {
