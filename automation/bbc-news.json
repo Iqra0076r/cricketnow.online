@@ -1,8 +1,16 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-19T13:45:07.317985+00:00",
+  "updatedAt": "2026-12-19T17:59:39.016001+00:00",
   "items": [
+    {
+      "title": "Emotional Root leads England before Ackerman ton",
+      "description": "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 15:53:14 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "New Zealand lead despite another Head century",
       "description": "Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.",
@@ -12,7 +20,7 @@
       "source": "BBC Sport"
     },
     {
-      "title": "India v Sri Lanka - third ODI scorecard",
+      "title": "Gill hits 172* & Kohli 107* as India beat SL - third ODI scorecard",
       "description": "Latest scorecard as India face Sri Lanka in the third one-day international in Ahmedabad.",
       "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237264?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 00:00:00 GMT",
@@ -36,19 +44,19 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Leicestershire sign paceman Fisher for T20 Blast",
-      "description": "Leicestershire sign New Zealand fast bowler Matthew Fisher as an overseas player for next season's T20 Blast.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cw30gggy066do?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 11:18:08 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw30gggy066do#0",
-      "source": "BBC Sport"
-    },
-    {
       "title": "Superb England take charge of first Test in SA",
       "description": "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 15:48:04 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o#1",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Leicestershire sign paceman Fisher for T20 Blast",
+      "description": "Leicestershire sign New Zealand fast bowler Matthew Fisher as an overseas player for next season's T20 Blast.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cw30gggy066do?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 11:18:08 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw30gggy066do#1",
       "source": "BBC Sport"
     },
     {
@@ -233,14 +241,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 09 Jun 2026 12:57:25 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Steven Spielberg's jaw-dropping shark classic",
-      "description": "You'll never go in the water again... Steven Spielberg's iconic blockbuster with bite",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m002p1mb?at_mid=UMAbG2lMNF&at_campaign=Jaws&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002p1mb&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Jaws&at_bbc_team=BBC&at_creation=Film",
-      "published": "Sun, 13 Dec 2026 23:00:13 GMT",
-      "guid": "https://www.bbc.co.uk/iplayer/episode/m002p1mb?at_mid=UMAbG2lMNF&at_campaign=Jaws&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002p1mb&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Jaws&at_bbc_team=BBC&at_creation=Film#7",
       "source": "BBC Sport"
     }
   ]
