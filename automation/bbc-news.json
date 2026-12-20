@@ -1,7 +1,7 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-19T21:01:55.519469+00:00",
+  "updatedAt": "2026-12-20T00:19:27.767119+00:00",
   "items": [
     {
       "title": "Brook defended after ugly dismissal in first Test",
@@ -44,19 +44,19 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Sixers beat Thunder in Sydney derby - Big Bash scorecard",
-      "description": "Latest scorecard as Sydney Thunder face Sydney Sixers in the Big Bash League.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243253?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243253#0",
-      "source": "BBC Sport"
-    },
-    {
       "title": "A day later, England show glimpses of new era",
       "description": "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 19:41:25 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo#1",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Sixers beat Thunder in Sydney derby - Big Bash scorecard",
+      "description": "Latest scorecard as Sydney Thunder face Sydney Sixers in the Big Bash League.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243253?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243253#1",
       "source": "BBC Sport"
     },
     {
@@ -68,19 +68,19 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Leicestershire sign paceman Fisher for T20 Blast",
-      "description": "Leicestershire sign New Zealand fast bowler Matthew Fisher as an overseas player for next season's T20 Blast.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cw30gggy066do?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 11:18:08 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw30gggy066do#1",
-      "source": "BBC Sport"
-    },
-    {
       "title": "Middlesex & Cornish guilty of conduct breaches against female staff",
       "description": "Middlesex and former club chief executive Andrew Cornish are found guilty of ECB conduct breaches towards female staff.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 17:41:19 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o#1",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Leicestershire sign paceman Fisher for T20 Blast",
+      "description": "Leicestershire sign New Zealand fast bowler Matthew Fisher as an overseas player for next season's T20 Blast.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cw30gggy066do?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 11:18:08 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw30gggy066do#2",
       "source": "BBC Sport"
     },
     {
@@ -129,14 +129,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 18:56:35 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Ireland name squad for historic tour of Pakistan",
-      "description": "Tim Tector and Stephen Doheny are named in Ireland's 15-man squad for the historic tour of Pakistan in January.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c60qjjpp8elxo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 17:01:50 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c60qjjpp8elxo#2",
       "source": "BBC Sport"
     },
     {
