@@ -1,22 +1,46 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-20T13:58:50.811380+00:00",
+  "updatedAt": "2026-12-20T18:10:57.585668+00:00",
   "items": [
+    {
+      "title": "England still 'miles off' despite SA win - Root",
+      "description": "England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 17:47:56 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "England begin Fleming era with statement win in South Africa",
+      "description": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 14:42:37 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Has Tribe created selection decision? SA-England player ratings",
+      "description": "Asa Tribe only came into the England team on the morning of the first Test against South Africa, but two impressive and composed knocks may have given Stephen Fleming and Joe Root a decision to make.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 15:04:09 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Test Match Special Podcast",
+      "description": "Joe Root looks back on an emotional week which finishes with a huge win over South Africa",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pv9b0l?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 17:07:00 GMT",
+      "guid": "https://www.bbc.co.uk/sounds/play/p0pv9b0l#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "NZ declare to set up potential thriller v Australia",
       "description": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 20 Dec 2026 09:05:24 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Scorchers beat Hurricanes by six wickets - Big Bash scorecard",
-      "description": "Latest scorecard as Perth Scorchers face Hobart Hurricanes in the Big Bash League.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243254?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243254#0",
       "source": "BBC Sport"
     },
     {
@@ -28,19 +52,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Emotional Root leads England before Ackerman ton",
-      "description": "Joe Root’s emotional century pushes his England team closer to a significant win in the first Test against South Africa, despite a scintillating ton in response from Marques Ackerman.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 15:53:14 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvy0e07rdr96o#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Gill hits 172* & Kohli 107* as India beat SL - third ODI scorecard",
-      "description": "Latest scorecard as India face Sri Lanka in the third one-day international in Ahmedabad.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237264?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237264#0",
+      "title": "Scorchers beat Hurricanes by six wickets - Big Bash scorecard",
+      "description": "Latest scorecard as Perth Scorchers face Hobart Hurricanes in the Big Bash League.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243254?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243254#1",
       "source": "BBC Sport"
     },
     {
@@ -48,7 +64,15 @@
       "description": "Jersey beat Italy by 19 runs as Zak Tribe breaks the island's ODI record in their final ICC Cricket World Cup Qualifier Play-off game.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cxnv4v9pev74o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 20 Dec 2026 10:14:36 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cxnv4v9pev74o#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cxnv4v9pev74o#1",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Gill hits 172* & Kohli 107* as India beat SL - third ODI scorecard",
+      "description": "Latest scorecard as India face Sri Lanka in the third one-day international in Ahmedabad.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237264?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237264#1",
       "source": "BBC Sport"
     },
     {
@@ -60,27 +84,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Test Match Special Podcast",
-      "description": "Emilio Gay gives his thoughts after the third day of the Test at The Wanderers.",
-      "link": "https://www.bbc.co.uk/sounds/play/p0pv5tps?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 17:28:00 GMT",
-      "guid": "https://www.bbc.co.uk/sounds/play/p0pv5tps#1",
-      "source": "BBC Sport"
-    },
-    {
       "title": "A day later, England show glimpses of new era",
       "description": "While England's performance on day one of the first Test against South Africa was typically Bazball, day two hinted at the Joe Root-Stephen Fleming era, says Stephan Shemilt.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 19:41:25 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo#1",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Sixers beat Thunder in Sydney derby - Big Bash scorecard",
-      "description": "Latest scorecard as Sydney Thunder face Sydney Sixers in the Big Bash League.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243253?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243253#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo#2",
       "source": "BBC Sport"
     },
     {
@@ -97,14 +105,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 17:41:19 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Superb England take charge of first Test in SA",
-      "description": "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 15:48:04 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o#2",
       "source": "BBC Sport"
     },
     {
@@ -141,6 +141,14 @@
     },
     {
       "title": "Test Match Special Podcast",
+      "description": "Emilio Gay gives his thoughts after the third day of the Test at The Wanderers.",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pv5tps?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 17:28:00 GMT",
+      "guid": "https://www.bbc.co.uk/sounds/play/p0pv5tps#4",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Test Match Special Podcast",
       "description": "Sonny Baker reacts to his electrifying spell at The Wanderers against South Africa.",
       "link": "https://www.bbc.co.uk/sounds/play/p0pv1m2y?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 17:12:00 GMT",
@@ -169,14 +177,6 @@
       "link": "https://www.bbc.co.uk/sounds/play/p0pr1bwj?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Dec 2026 13:08:00 GMT",
       "guid": "https://www.bbc.co.uk/sounds/play/p0pr1bwj#4",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Test Match Special Podcast",
-      "description": "Reaction from Harry Brook at the SCG where England win the T20 series down under.",
-      "link": "https://www.bbc.co.uk/sounds/play/p0pqj4jt?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 29 Nov 2026 14:45:00 GMT",
-      "guid": "https://www.bbc.co.uk/sounds/play/p0pqj4jt#4",
       "source": "BBC Sport"
     },
     {
