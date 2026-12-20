@@ -1,8 +1,24 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-20T07:27:16.696489+00:00",
+  "updatedAt": "2026-12-20T13:58:50.811380+00:00",
   "items": [
+    {
+      "title": "NZ declare to set up potential thriller v Australia",
+      "description": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 09:05:24 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Scorchers beat Hurricanes by six wickets - Big Bash scorecard",
+      "description": "Latest scorecard as Perth Scorchers face Hobart Hurricanes in the Big Bash League.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243254?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243254#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "Brook defended after ugly dismissal in first Test",
       "description": "Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugly dismissal on day three of the first Test against South Africa in Johannesburg.",
@@ -20,11 +36,19 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Test Match Special Podcast",
-      "description": "Emilio Gay gives his thoughts after the third day of the Test at The Wanderers.",
-      "link": "https://www.bbc.co.uk/sounds/play/p0pv5tps?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 17:28:00 GMT",
-      "guid": "https://www.bbc.co.uk/sounds/play/p0pv5tps#0",
+      "title": "Gill hits 172* & Kohli 107* as India beat SL - third ODI scorecard",
+      "description": "Latest scorecard as India face Sri Lanka in the third one-day international in Ahmedabad.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237264?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237264#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Zak Tribe breaks brother's record in Jersey win over Italy",
+      "description": "Jersey beat Italy by 19 runs as Zak Tribe breaks the island's ODI record in their final ICC Cricket World Cup Qualifier Play-off game.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cxnv4v9pev74o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 10:14:36 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cxnv4v9pev74o#0",
       "source": "BBC Sport"
     },
     {
@@ -32,15 +56,15 @@
       "description": "Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 10:21:17 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko#1",
       "source": "BBC Sport"
     },
     {
-      "title": "Gill hits 172* & Kohli 107* as India beat SL - third ODI scorecard",
-      "description": "Latest scorecard as India face Sri Lanka in the third one-day international in Ahmedabad.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237264?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237264#0",
+      "title": "Test Match Special Podcast",
+      "description": "Emilio Gay gives his thoughts after the third day of the Test at The Wanderers.",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pv5tps?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 19 Dec 2026 17:28:00 GMT",
+      "guid": "https://www.bbc.co.uk/sounds/play/p0pv5tps#1",
       "source": "BBC Sport"
     },
     {
@@ -60,11 +84,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Superb England take charge of first Test in SA",
-      "description": "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 15:48:04 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o#1",
+      "title": "Leicestershire sign paceman Fisher for T20 Blast",
+      "description": "Leicestershire sign New Zealand fast bowler Matthew Fisher as an overseas player for next season's T20 Blast.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cw30gggy066do?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 11:18:08 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw30gggy066do#2",
       "source": "BBC Sport"
     },
     {
@@ -72,15 +96,15 @@
       "description": "Middlesex and former club chief executive Andrew Cornish are found guilty of ECB conduct breaches towards female staff.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 17:41:19 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o#2",
       "source": "BBC Sport"
     },
     {
-      "title": "Leicestershire sign paceman Fisher for T20 Blast",
-      "description": "Leicestershire sign New Zealand fast bowler Matthew Fisher as an overseas player for next season's T20 Blast.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cw30gggy066do?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 11:18:08 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw30gggy066do#2",
+      "title": "Superb England take charge of first Test in SA",
+      "description": "England’s new era is given lift-off by a sensational bowling display that hands the tourists complete control of the first Test against South Africa.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 15:48:04 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cj75225vg269o#2",
       "source": "BBC Sport"
     },
     {
@@ -113,22 +137,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 19:32:40 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Nortje derails England's solid start to Fleming era",
-      "description": "England’s promising start to the reign of coach Stephen Fleming is derailed by a thunderous spell from South Africa’s Anrich Nortje and mistakes out of the Bazball era on the first day of the first Test.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 15:43:03 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckd6112259v1o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "ECB announces new framework to protect county game",
-      "description": "The ECB introduces a new financial framework designed to protect the long-term health of county cricket.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 18:56:35 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ck5y11q4x4z8o#2",
       "source": "BBC Sport"
     },
     {
