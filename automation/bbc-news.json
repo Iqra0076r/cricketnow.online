@@ -1,14 +1,38 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-21T03:27:48.031150+00:00",
+  "updatedAt": "2026-12-21T11:25:24.719611+00:00",
   "items": [
+    {
+      "title": "New Zealand pull off last-gasp win over Australia",
+      "description": "A depleted New Zealand earn a first Test victory over Australia in 15 years by breaking the hosts' resistance in a classic final-hour finale in Adelaide.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 09:41:04 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Professional & disciplined England is just what was needed - Agnew",
+      "description": "Stephen Fleming and Joe Root delivered the professional and disciplined performance England will have hoped for in the first Test win over South Africa, writes Jonathan Agnew.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy00nd86w46o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 06:23:45 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmy00nd86w46o#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "England still 'miles off' despite SA win - Root",
       "description": "England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 20 Dec 2026 17:47:56 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Jersey get ODI status & move closer to World Cup",
+      "description": "Jersey secure one-day international status and move a step closer to qualifying for the 2027 50-over Cricket World Cup.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 10:37:25 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o#0",
       "source": "BBC Sport"
     },
     {
@@ -32,15 +56,7 @@
       "description": "Joe Root looks back on an emotional week which finishes with a huge win over South Africa",
       "link": "https://www.bbc.co.uk/sounds/play/p0pv9b0l?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 20 Dec 2026 17:07:00 GMT",
-      "guid": "https://www.bbc.co.uk/sounds/play/p0pv9b0l#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "NZ declare to set up potential thriller v Australia",
-      "description": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 09:05:24 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o#0",
+      "guid": "https://www.bbc.co.uk/sounds/play/p0pv9b0l#1",
       "source": "BBC Sport"
     },
     {
@@ -52,6 +68,14 @@
       "source": "BBC Sport"
     },
     {
+      "title": "NZ declare to set up potential thriller v Australia",
+      "description": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 09:05:24 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o#1",
+      "source": "BBC Sport"
+    },
+    {
       "title": "Scorchers beat Hurricanes by six wickets - Big Bash scorecard",
       "description": "Latest scorecard as Perth Scorchers face Hobart Hurricanes in the Big Bash League.",
       "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243254?at_medium=RSS&at_campaign=rss",
@@ -60,27 +84,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Zak Tribe breaks brother's record in Jersey win over Italy",
-      "description": "Jersey beat Italy by 19 runs as Zak Tribe breaks the island's ODI record in their final ICC Cricket World Cup Qualifier Play-off game.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cxnv4v9pev74o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 10:14:36 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cxnv4v9pev74o#1",
-      "source": "BBC Sport"
-    },
-    {
       "title": "Gill hits 172* & Kohli 107* as India beat SL - third ODI scorecard",
       "description": "Latest scorecard as India face Sri Lanka in the third one-day international in Ahmedabad.",
       "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237264?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 00:00:00 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237264#1",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "New Zealand lead despite another Head century",
-      "description": "Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 10:21:17 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko#1",
       "source": "BBC Sport"
     },
     {
@@ -228,11 +236,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Steven Spielberg's jaw-dropping shark classic",
-      "description": "You'll never go in the water again... Steven Spielberg's iconic blockbuster with bite",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m002p1mb?at_mid=UMAbG2lMNF&at_campaign=Jaws&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002p1mb&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Jaws&at_bbc_team=BBC&at_creation=Film",
-      "published": "Sun, 13 Dec 2026 23:00:13 GMT",
-      "guid": "https://www.bbc.co.uk/iplayer/episode/m002p1mb?at_mid=UMAbG2lMNF&at_campaign=Jaws&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m002p1mb&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Jaws&at_bbc_team=BBC&at_creation=Film#7",
+      "title": "The making of Band Aid's iconic Christmas hit, 42 years on",
+      "description": "Rare and unseen moments from the making of the hit single by charity supergroup Band Aid.",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m0025gmy/the-making-of-do-they-know-its-christmas?at_mid=Ic6fsbnoVI&at_campaign=The_Making_of_Do_They_Know_Its_Christmas&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0025gmy&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Making_of_Do_They_Know_Its_Christmas&at_bbc_team=BBC",
+      "published": "Mon, 25 Nov 2024 06:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/iplayer/episode/m0025gmy/the-making-of-do-they-know-its-christmas?at_mid=Ic6fsbnoVI&at_campaign=The_Making_of_Do_They_Know_Its_Christmas&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0025gmy&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Making_of_Do_They_Know_Its_Christmas&at_bbc_team=BBC#7",
       "source": "BBC Sport"
     }
   ]
