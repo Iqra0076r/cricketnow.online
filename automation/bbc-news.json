@@ -1,8 +1,32 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-21T11:25:24.719611+00:00",
+  "updatedAt": "2026-12-21T20:39:30.373452+00:00",
   "items": [
+    {
+      "title": "'People expected us to get smashed' - Atkinson on 'huge' win",
+      "description": "Gus Atkinson says England's win in the first Test against South Africa is \"huge\" after some had expected the tourists to get \"smashed\" in Johannesburg.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 12:00:06 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c39wwjej42jjo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Stokes named Kolkata Knight Riders captain",
+      "description": "Kolkata Knight Riders name ex-England skipper Ben Stokes as their captain for the 2027 Indian Premier League.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 15:34:29 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Test Match Special Podcast",
+      "description": "Reaction and analysis as New Zealand claim only their 4th Test Match win in Australia.",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pvg6sh?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 16:30:00 GMT",
+      "guid": "https://www.bbc.co.uk/sounds/play/p0pvg6sh#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "New Zealand pull off last-gasp win over Australia",
       "description": "A depleted New Zealand earn a first Test victory over Australia in 15 years by breaking the hosts' resistance in a classic final-hour finale in Adelaide.",
@@ -40,7 +64,7 @@
       "description": "England dodge the Johannesburg weather and overcome the resistance of Temba Bavuma to complete a statement win in the first Test against South Africa.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 20 Dec 2026 14:42:37 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw055jgm3dn2o#1",
       "source": "BBC Sport"
     },
     {
@@ -48,7 +72,7 @@
       "description": "Asa Tribe only came into the England team on the morning of the first Test against South Africa, but two impressive and composed knocks may have given Stephen Fleming and Joe Root a decision to make.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 20 Dec 2026 15:04:09 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo#1",
       "source": "BBC Sport"
     },
     {
@@ -68,19 +92,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "NZ declare to set up potential thriller v Australia",
-      "description": "New Zealand are eyeing a famous win against Australia in Adelaide after setting the hosts a target of 351 on the final day of the second Test.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 09:05:24 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvkggjjg8304o#1",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Scorchers beat Hurricanes by six wickets - Big Bash scorecard",
-      "description": "Latest scorecard as Perth Scorchers face Hobart Hurricanes in the Big Bash League.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243254?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243254#1",
+      "title": "Heat beat Stars by five wickets - Big Bash scorecard",
+      "description": "Latest scorecard as Melbourne Stars face Brisbane Heat in the Big Bash League.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243255?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243255#1",
       "source": "BBC Sport"
     },
     {
@@ -88,7 +104,7 @@
       "description": "Latest scorecard as India face Sri Lanka in the third one-day international in Ahmedabad.",
       "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237264?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237264#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237264#2",
       "source": "BBC Sport"
     },
     {
@@ -124,19 +140,19 @@
       "source": "BBC Sport"
     },
     {
+      "title": "Essex stalwart Westley awarded testimonial year",
+      "description": "Essex announce that Tom Westley, the club's longest-serving player, will be honoured with a testimonial year in 2027.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cq5y1y08nxdno?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 18 Dec 2026 16:06:33 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq5y1y08nxdno#2",
+      "source": "BBC Sport"
+    },
+    {
       "title": "Big-money signings are sustainable, says CEO - what's going on at PSL?",
       "description": "The Pakistan Super League's chief executive tells BBC Sport its big-money signings are sustainable - and are part of a plan to be biggest league in the world.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 08:47:00 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Two brothers, two international 50s, one proud dad",
-      "description": "BBC Sport meets Mark Tribe, whose sons Asa and Zak scored 50s for Jersey and England on the same day.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cq0l33kpxejlo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 14:59:17 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq0l33kpxejlo#2",
       "source": "BBC Sport"
     },
     {
@@ -225,22 +241,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Sep 2026 13:16:46 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o#6",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "What are the ICC pitch ratings and how does the system work?",
-      "description": "BBC Sport's Ask Me Anything team explains pitch ratings after the Lord's pitch was rated 'unsatisfactory' by ICC.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 09 Jun 2026 12:57:25 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "The making of Band Aid's iconic Christmas hit, 42 years on",
-      "description": "Rare and unseen moments from the making of the hit single by charity supergroup Band Aid.",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0025gmy/the-making-of-do-they-know-its-christmas?at_mid=Ic6fsbnoVI&at_campaign=The_Making_of_Do_They_Know_Its_Christmas&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0025gmy&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Making_of_Do_They_Know_Its_Christmas&at_bbc_team=BBC",
-      "published": "Mon, 25 Nov 2024 06:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/iplayer/episode/m0025gmy/the-making-of-do-they-know-its-christmas?at_mid=Ic6fsbnoVI&at_campaign=The_Making_of_Do_They_Know_Its_Christmas&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0025gmy&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=The_Making_of_Do_They_Know_Its_Christmas&at_bbc_team=BBC#7",
       "source": "BBC Sport"
     }
   ]
