@@ -1,8 +1,40 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-22T02:57:45.161154+00:00",
+  "updatedAt": "2026-12-22T10:56:23.595476+00:00",
   "items": [
+    {
+      "title": "With Smith set to return, what are England's options?",
+      "description": "With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 10:52:44 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Fraser-McGurk hits fastest BBL century off 32 balls",
+      "description": "Australia batter Jake Fraser-McGurk finishes with 136 off 50 balls for Melbourne Renegades against the Sydney Sixers in the Big Bash League.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 10:09:54 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Catchin' Sachin - predicting when Root might break run-scoring record",
+      "description": "With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 07:53:04 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Lyon overlooked again as Australia call up Murphy",
+      "description": "Nathan Lyon is overlooked by Australia despite their injury crisis in the ongoing Test series against New Zealand, with off-spinner Todd Murphy called up.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c6lyylrkzxmgo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 22 Dec 2026 09:29:59 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6lyylrkzxmgo#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "'People expected us to get smashed' - Atkinson on 'huge' win",
       "description": "Gus Atkinson says England's win in the first Test against South Africa is \"huge\" after some had expected the tourists to get \"smashed\" in Johannesburg.",
@@ -20,19 +52,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Test Match Special Podcast",
-      "description": "Reaction and analysis as New Zealand claim only their 4th Test Match win in Australia.",
-      "link": "https://www.bbc.co.uk/sounds/play/p0pvg6sh?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 16:30:00 GMT",
-      "guid": "https://www.bbc.co.uk/sounds/play/p0pvg6sh#0",
-      "source": "BBC Sport"
-    },
-    {
       "title": "New Zealand pull off last-gasp win over Australia",
       "description": "A depleted New Zealand earn a first Test victory over Australia in 15 years by breaking the hosts' resistance in a classic final-hour finale in Adelaide.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 21 Dec 2026 09:41:04 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o#1",
       "source": "BBC Sport"
     },
     {
@@ -40,7 +64,7 @@
       "description": "Stephen Fleming and Joe Root delivered the professional and disciplined performance England will have hoped for in the first Test win over South Africa, writes Jonathan Agnew.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy00nd86w46o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 21 Dec 2026 06:23:45 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmy00nd86w46o#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmy00nd86w46o#1",
       "source": "BBC Sport"
     },
     {
@@ -48,15 +72,7 @@
       "description": "England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 20 Dec 2026 17:47:56 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Jersey get ODI status & move closer to World Cup",
-      "description": "Jersey secure one-day international status and move a step closer to qualifying for the 2027 50-over Cricket World Cup.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 10:37:25 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo#1",
       "source": "BBC Sport"
     },
     {
@@ -68,19 +84,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Has Tribe created selection decision? SA-England player ratings",
-      "description": "Asa Tribe only came into the England team on the morning of the first Test against South Africa, but two impressive and composed knocks may have given Stephen Fleming and Joe Root a decision to make.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 15:04:09 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo#1",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Test Match Special Podcast",
-      "description": "Joe Root looks back on an emotional week which finishes with a huge win over South Africa",
-      "link": "https://www.bbc.co.uk/sounds/play/p0pv9b0l?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 17:07:00 GMT",
-      "guid": "https://www.bbc.co.uk/sounds/play/p0pv9b0l#1",
+      "title": "Jersey get ODI status & move closer to World Cup",
+      "description": "Jersey secure one-day international status and move a step closer to qualifying for the 2027 50-over Cricket World Cup.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 10:37:25 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o#1",
       "source": "BBC Sport"
     },
     {
@@ -88,23 +96,15 @@
       "description": "Emilio Gay defends Harry Brook after the England vice-captain succumbs to an ugly dismissal on day three of the first Test against South Africa in Johannesburg.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 19 Dec 2026 18:09:04 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cwe85846nl2ro#2",
       "source": "BBC Sport"
     },
     {
-      "title": "Heat beat Stars by five wickets - Big Bash scorecard",
-      "description": "Latest scorecard as Melbourne Stars face Brisbane Heat in the Big Bash League.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243255?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243255#1",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Gill hits 172* & Kohli 107* as India beat SL - third ODI scorecard",
-      "description": "Latest scorecard as India face Sri Lanka in the third one-day international in Ahmedabad.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237264?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 19 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237264#2",
+      "title": "Has Tribe created selection decision? SA-England player ratings",
+      "description": "Asa Tribe only came into the England team on the morning of the first Test against South Africa, but two impressive and composed knocks may have given Stephen Fleming and Joe Root a decision to make.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 15:04:09 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo#2",
       "source": "BBC Sport"
     },
     {
@@ -140,19 +140,27 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Essex stalwart Westley awarded testimonial year",
-      "description": "Essex announce that Tom Westley, the club's longest-serving player, will be honoured with a testimonial year in 2027.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cq5y1y08nxdno?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 16:06:33 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq5y1y08nxdno#2",
-      "source": "BBC Sport"
-    },
-    {
       "title": "Big-money signings are sustainable, says CEO - what's going on at PSL?",
       "description": "The Pakistan Super League's chief executive tells BBC Sport its big-money signings are sustainable - and are part of a plan to be biggest league in the world.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 08:47:00 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cke89rr7576mo#2",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Test Match Special Podcast",
+      "description": "Joe Root looks back on an emotional week which finishes with a huge win over South Africa",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pv9b0l?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 20 Dec 2026 17:07:00 GMT",
+      "guid": "https://www.bbc.co.uk/sounds/play/p0pv9b0l#4",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Test Match Special Podcast",
+      "description": "Reaction and analysis as New Zealand claim only their 4th Test Match win in Australia.",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pvg6sh?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 21 Dec 2026 16:30:00 GMT",
+      "guid": "https://www.bbc.co.uk/sounds/play/p0pvg6sh#4",
       "source": "BBC Sport"
     },
     {
@@ -172,27 +180,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Nortje nicks England wickets in Proteas fightback",
-      "description": "Asa Tribe reacts to his 50 on his Test debut, despite only just being added to the squad.",
-      "link": "https://www.bbc.co.uk/sounds/play/p0pttywr?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 17 Dec 2026 17:27:00 GMT",
-      "guid": "https://www.bbc.co.uk/sounds/play/p0pttywr#4",
-      "source": "BBC Sport"
-    },
-    {
       "title": "Stumped podcast: Gambhir hits back at his India critics",
       "description": "Gambhir has questioned the value of some of India's most respected cricket voices.",
       "link": "https://www.bbc.co.uk/sounds/play/w3ct99g9?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 03 Dec 2026 15:12:00 GMT",
       "guid": "https://www.bbc.co.uk/sounds/play/w3ct99g9#4",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Test Match Special Podcast",
-      "description": "Reaction from Tom Banton & Brendon McCullum as England lose final T20 in Canberra.",
-      "link": "https://www.bbc.co.uk/sounds/play/p0pr1bwj?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Dec 2026 13:08:00 GMT",
-      "guid": "https://www.bbc.co.uk/sounds/play/p0pr1bwj#4",
       "source": "BBC Sport"
     },
     {
@@ -241,6 +233,14 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Sep 2026 13:16:46 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o#6",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "What are the ICC pitch ratings and how does the system work?",
+      "description": "BBC Sport's Ask Me Anything team explains pitch ratings after the Lord's pitch was rated 'unsatisfactory' by ICC.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 09 Jun 2026 12:57:25 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
       "source": "BBC Sport"
     }
   ]
