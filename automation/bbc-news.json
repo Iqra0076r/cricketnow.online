@@ -1,7 +1,7 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-23T00:05:36.888534+00:00",
+  "updatedAt": "2026-12-23T08:08:21.870753+00:00",
   "items": [
     {
       "title": "With Smith set to return, what are England's options?",
@@ -56,7 +56,7 @@
       "description": "Can England build on their first Test victory over South Africa in Johannesburg?",
       "link": "https://www.bbc.co.uk/sounds/play/p0pvj5h1?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 06:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sounds/play/p0pvj5h1#0",
+      "guid": "https://www.bbc.co.uk/sounds/play/p0pvj5h1#1",
       "source": "BBC Sport"
     },
     {
@@ -96,7 +96,7 @@
       "description": "England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 20 Dec 2026 17:47:56 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo#2",
       "source": "BBC Sport"
     },
     {
@@ -137,14 +137,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cw30gggy066do?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 18 Dec 2026 11:18:08 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw30gggy066do#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Middlesex & Cornish guilty of conduct breaches against female staff",
-      "description": "Middlesex and former club chief executive Andrew Cornish are found guilty of ECB conduct breaches towards female staff.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 18 Dec 2026 17:41:19 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5y4j4d47dg9o#2",
       "source": "BBC Sport"
     },
     {
@@ -241,6 +233,14 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Sep 2026 13:16:46 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o#6",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "What are the ICC pitch ratings and how does the system work?",
+      "description": "BBC Sport's Ask Me Anything team explains pitch ratings after the Lord's pitch was rated 'unsatisfactory' by ICC.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 09 Jun 2026 12:57:25 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
       "source": "BBC Sport"
     }
   ]
