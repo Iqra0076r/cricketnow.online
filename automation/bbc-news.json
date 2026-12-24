@@ -1,8 +1,32 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-24T04:25:40.550673+00:00",
+  "updatedAt": "2026-12-24T13:01:28.935058+00:00",
   "items": [
+    {
+      "title": "Tribe doubtful for Test after missing training",
+      "description": "Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 12:57:25 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "D'Oliveira and Waite sign new Worcestershire deals",
+      "description": "Worcestershire captain Brett D'Oliveira signs a new deal keeping him at New Road until 2028.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy00gq0rgx4o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 11:18:42 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmy00gq0rgx4o#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Melbourne Renegades v Hobart Hurricanes - Big Bash scorecard",
+      "description": "Latest scorecard as Melbourne Renegades face Hobart Hurricanes in the Big Bash League.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243258?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243258#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "Robinson ranked best bowler in world - two years after nearly retiring",
       "description": "Ollie Robinson says being ranked as the world's number one Test bowler makes enduring the hard days of his England exile worthwhile.",
@@ -40,7 +64,7 @@
       "description": "With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 07:53:04 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o#1",
       "source": "BBC Sport"
     },
     {
@@ -48,15 +72,7 @@
       "description": "Lancashire sign Worcestershire fast bowler Adam Finch - the first arrival since their mass reshuffle.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5744lgegrjyo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 23 Dec 2026 15:15:26 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5744lgegrjyo#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "India race to victory against Sri Lanka - first T20 scorecard",
-      "description": "Latest scorecard as India face Sri Lanka in the first T20 International in Rajkot.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237265?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237265#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5744lgegrjyo#1",
       "source": "BBC Sport"
     },
     {
@@ -88,7 +104,7 @@
       "description": "Nathan Lyon is overlooked by Australia despite their injury crisis in the ongoing Test series against New Zealand, with off-spinner Todd Murphy called up.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c6lyylrkzxmgo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 09:29:59 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6lyylrkzxmgo#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6lyylrkzxmgo#2",
       "source": "BBC Sport"
     },
     {
@@ -96,7 +112,7 @@
       "description": "A look at how the best players in Test cricket history rank for highest number of average runs scored per Test match.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cw1mm9prxg14o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 17:04:49 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw1mm9prxg14o#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw1mm9prxg14o#2",
       "source": "BBC Sport"
     },
     {
@@ -145,14 +161,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 21 Dec 2026 10:37:25 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Has Tribe created selection decision? SA-England player ratings",
-      "description": "Asa Tribe only came into the England team on the morning of the first Test against South Africa, but two impressive and composed knocks may have given Stephen Fleming and Joe Root a decision to make.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 15:04:09 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmz773q30djlo#2",
       "source": "BBC Sport"
     },
     {
@@ -233,14 +241,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cy5zk6r5p6po?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 11:56:22 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cy5zk6r5p6po#6",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "How often does a team forfeit an innings?",
-      "description": "BBC Sport's Ask Me Anything team looks into how often teams have forfeited an innings in the history of the County Championship",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 02 Sep 2026 13:16:46 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o#6",
       "source": "BBC Sport"
     }
   ]
