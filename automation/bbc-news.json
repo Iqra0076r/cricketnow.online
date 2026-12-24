@@ -1,14 +1,22 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-24T13:01:28.935058+00:00",
+  "updatedAt": "2026-12-24T19:44:03.382294+00:00",
   "items": [
     {
       "title": "Tribe doubtful for Test after missing training",
       "description": "Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 12:57:25 GMT",
+      "published": "Thu, 24 Dec 2026 13:26:21 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "India v Sri Lanka - second T20 scorecard",
+      "description": "Latest scorecard as India face Sri Lanka in the second T20 international in Cuttack.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237266?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 24 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237266#0",
       "source": "BBC Sport"
     },
     {
@@ -20,7 +28,7 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Melbourne Renegades v Hobart Hurricanes - Big Bash scorecard",
+      "title": "Melbourne Renegades beat Hobart Hurricanes by six wickets in Big Bash",
       "description": "Latest scorecard as Melbourne Renegades face Hobart Hurricanes in the Big Bash League.",
       "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243258?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 24 Dec 2026 00:00:00 GMT",
@@ -56,7 +64,7 @@
       "description": "With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 10:52:44 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo#1",
       "source": "BBC Sport"
     },
     {
@@ -96,7 +104,7 @@
       "description": "Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 10:09:54 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo#2",
       "source": "BBC Sport"
     },
     {
@@ -145,22 +153,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 21 Dec 2026 09:41:04 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmpqqjwe7918o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "England still 'miles off' despite SA win - Root",
-      "description": "England captain Joe Root says his team are still “miles off”, despite an impressive victory over South Africa in the first Test in Johannesburg.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 20 Dec 2026 17:47:56 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmkggw12wrzpo#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Jersey get ODI status & move closer to World Cup",
-      "description": "Jersey secure one-day international status and move a step closer to qualifying for the 2027 50-over Cricket World Cup.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 10:37:25 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cxddd7n5pre3o#2",
       "source": "BBC Sport"
     },
     {
@@ -241,6 +233,14 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cy5zk6r5p6po?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 17 Dec 2026 11:56:22 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cy5zk6r5p6po#6",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "How often does a team forfeit an innings?",
+      "description": "BBC Sport's Ask Me Anything team looks into how often teams have forfeited an innings in the history of the County Championship",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 02 Sep 2026 13:16:46 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o#6",
       "source": "BBC Sport"
     }
   ]
