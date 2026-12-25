@@ -1,14 +1,30 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-25T04:04:45.364914+00:00",
+  "updatedAt": "2026-12-25T12:54:07.194620+00:00",
   "items": [
     {
-      "title": "Tribe doubtful for Test after missing training",
-      "description": "Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 13:26:21 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo#0",
+      "title": "Tribe out of tour after Christmas Eve eye surgery",
+      "description": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 09:43:10 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "When England's players held a Christmas panto",
+      "description": "How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 12:04:29 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "BBC Sport's big cricket quiz of the year",
+      "description": "Test your knowledge with BBC Sport's big cricket quiz of 2026.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 08:25:35 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo#0",
       "source": "BBC Sport"
     },
     {
@@ -48,23 +64,7 @@
       "description": "Brydon Carse is reprimanded by the Cricket Regulator for breaching the England and Wales Cricket Board's (ECB) professional conduct regulations following an incident outside a Derby nightclub in August, but has avoided any further sanctions.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/ckeqqn3ne4n2o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 23 Dec 2026 12:01:37 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckeqqn3ne4n2o#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Strikers beat Thunder by four wickets - Big Bash scorecard",
-      "description": "Latest scorecard as Adelaide Strikers face Sydney Thunder in the Big Bash League.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243257?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243257#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "With Smith set to return, what are England's options?",
-      "description": "With Jamie Smith set to return to training, England's options for the second Test against South Africa are analysed and you can vote for your XI.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 10:52:44 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6wyy9n9ppveo#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckeqqn3ne4n2o#1",
       "source": "BBC Sport"
     },
     {
