@@ -1,7 +1,7 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-25T19:30:23.630054+00:00",
+  "updatedAt": "2026-12-25T23:38:39.175641+00:00",
   "items": [
     {
       "title": "Tribe out of tour after Christmas Eve eye surgery",
@@ -28,7 +28,7 @@
       "source": "BBC Sport"
     },
     {
-      "title": "India v Sri Lanka - second T20 scorecard",
+      "title": "India beat Sri Lanka to win T20 series - scorecard",
       "description": "Latest scorecard as India face Sri Lanka in the second T20 international in Cuttack.",
       "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237266?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 24 Dec 2026 00:00:00 GMT",
@@ -41,14 +41,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy00gq0rgx4o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 24 Dec 2026 11:18:42 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmy00gq0rgx4o#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Melbourne Renegades beat Hobart Hurricanes by six wickets in Big Bash",
-      "description": "Latest scorecard as Melbourne Renegades face Hobart Hurricanes in the Big Bash League.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243258?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243258#0",
       "source": "BBC Sport"
     },
     {
@@ -241,6 +233,14 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Sep 2026 13:16:46 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o#6",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "What are the ICC pitch ratings and how does the system work?",
+      "description": "BBC Sport's Ask Me Anything team explains pitch ratings after the Lord's pitch was rated 'unsatisfactory' by ICC.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 09 Jun 2026 12:57:25 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
       "source": "BBC Sport"
     }
   ]
