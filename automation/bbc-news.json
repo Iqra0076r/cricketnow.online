@@ -1,7 +1,7 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-26T18:34:10.285511+00:00",
+  "updatedAt": "2026-12-26T23:16:10.300751+00:00",
   "items": [
     {
       "title": "Bavuma battles before England dismiss SA for 247",
@@ -20,6 +20,14 @@
       "source": "BBC Sport"
     },
     {
+      "title": "Test Match Special Podcast",
+      "description": "England bowling coach Eric Simons looks back on the first day of the Test at Centurion.",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pw73fy?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 17:32:00 GMT",
+      "guid": "https://www.bbc.co.uk/sounds/play/p0pw73fy#0",
+      "source": "BBC Sport"
+    },
+    {
       "title": "Chohan taken to hospital after collision with team-mate",
       "description": "English spinner Jafer Chohan is taken to hospital after colliding with Sydney Sixers team-mate Lachlan Shaw during a Big Bash game.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo?at_medium=RSS&at_campaign=rss",
@@ -33,14 +41,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243260?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 26 Dec 2026 00:00:00 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243260#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Australia reach 81-3 against NZ before rain ruins day one - third Test scorecard",
-      "description": "Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237191?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237191#0",
       "source": "BBC Sport"
     },
     {
