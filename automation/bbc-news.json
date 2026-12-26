@@ -1,14 +1,38 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-26T12:13:40.875039+00:00",
+  "updatedAt": "2026-12-26T18:34:10.285511+00:00",
   "items": [
     {
-      "title": "Sydney Sixers beat Brisbane Heat by 27 runs - Big Bash scorecard",
-      "description": "Latest scorecard as Sydney Sixers face Brisbane Heat in the Big Bash League.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243259?at_medium=RSS&at_campaign=rss",
+      "title": "Bavuma battles before England dismiss SA for 247",
+      "description": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 16:04:16 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Boundary pegs removed after injury to Root",
+      "description": "Boundary pegs that caused an injury to Joe Root will be removed before the second day of England's second Test against South Africa at Centurion Park.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 17:39:04 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Chohan taken to hospital after collision with team-mate",
+      "description": "English spinner Jafer Chohan is taken to hospital after colliding with Sydney Sixers team-mate Lachlan Shaw during a Big Bash game.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 13:12:51 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Melbourne Stars defeat Perth Scorchers by 31 runs - Big Bash scorecard",
+      "description": "Latest scorecard as Perth Scorchers face Melbourne Stars in the Big Bash League.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243260?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243259#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243260#0",
       "source": "BBC Sport"
     },
     {
@@ -17,14 +41,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237191?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 25 Dec 2026 00:00:00 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237191#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Tribe out of tour after Christmas Eve eye surgery",
-      "description": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 09:43:10 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo#0",
       "source": "BBC Sport"
     },
     {
@@ -40,7 +56,15 @@
       "description": "Test your knowledge with BBC Sport's big cricket quiz of 2026.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 25 Dec 2026 08:25:35 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo#1",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Tribe out of tour after Christmas Eve eye surgery",
+      "description": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 09:43:10 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo#1",
       "source": "BBC Sport"
     },
     {
@@ -68,19 +92,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Catchin' Sachin - predicting when Root might break run-scoring record",
-      "description": "With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 07:53:04 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o#1",
-      "source": "BBC Sport"
-    },
-    {
       "title": "Lancashire sign England Lions paceman Finch",
       "description": "Lancashire sign Worcestershire fast bowler Adam Finch - the first arrival since their mass reshuffle.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5744lgegrjyo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 23 Dec 2026 15:15:26 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5744lgegrjyo#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5744lgegrjyo#2",
       "source": "BBC Sport"
     },
     {
@@ -121,14 +137,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cw1mm9prxg14o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 22 Dec 2026 17:04:49 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cw1mm9prxg14o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Stokes named Kolkata Knight Riders captain",
-      "description": "Kolkata Knight Riders name ex-England skipper Ben Stokes as their captain for the 2027 Indian Premier League.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 21 Dec 2026 15:34:29 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6p99rexd8kvo#2",
       "source": "BBC Sport"
     },
     {
@@ -233,14 +241,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 09 Jun 2026 12:57:25 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Famous fans celebrate 50 years of Aardman's animation magic",
-      "description": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
-      "published": "Mon, 21 Dec 2026 22:01:00 GMT",
-      "guid": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC#7",
       "source": "BBC Sport"
     }
   ]
