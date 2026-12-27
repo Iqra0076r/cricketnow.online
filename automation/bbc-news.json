@@ -1,8 +1,16 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-27T03:45:00.412636+00:00",
+  "updatedAt": "2026-12-27T10:52:54.707624+00:00",
   "items": [
+    {
+      "title": "NZ trail Australia by 119 runs - third Test scorecard",
+      "description": "Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237191?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237191#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "Boundary pegs removed after injury to Root",
       "description": "Boundary pegs that caused an injury to Joe Root will be removed before the second day of England's second Test against South Africa at Centurion Park.",
@@ -28,19 +36,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Chohan taken to hospital after collision with team-mate",
-      "description": "English spinner Jafer Chohan is taken to hospital after colliding with Sydney Sixers team-mate Lachlan Shaw during a Big Bash game.",
+      "title": "Chohan to have surgery on facial fracture after team-mate collision",
+      "description": "English spinner Jafer Chohan will have surgery on a facial fracture after colliding with Sydney Sixers team-mate Lachlan Shaw during their men's Big Bash League game against Brisbane Heat.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 13:12:51 GMT",
+      "published": "Sun, 27 Dec 2026 08:45:11 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Melbourne Stars defeat Perth Scorchers by 31 runs - Big Bash scorecard",
-      "description": "Latest scorecard as Perth Scorchers face Melbourne Stars in the Big Bash League.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243260?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243260#0",
       "source": "BBC Sport"
     },
     {
@@ -48,7 +48,7 @@
       "description": "How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 25 Dec 2026 12:04:29 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o#1",
       "source": "BBC Sport"
     },
     {
