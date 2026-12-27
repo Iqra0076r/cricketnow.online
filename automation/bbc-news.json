@@ -1,22 +1,22 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-26T23:16:10.300751+00:00",
+  "updatedAt": "2026-12-27T03:45:00.412636+00:00",
   "items": [
-    {
-      "title": "Bavuma battles before England dismiss SA for 247",
-      "description": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 16:04:16 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o#0",
-      "source": "BBC Sport"
-    },
     {
       "title": "Boundary pegs removed after injury to Root",
       "description": "Boundary pegs that caused an injury to Joe Root will be removed before the second day of England's second Test against South Africa at Centurion Park.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 26 Dec 2026 17:39:04 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Bavuma battles before England dismiss SA for 247",
+      "description": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 26 Dec 2026 16:04:16 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o#0",
       "source": "BBC Sport"
     },
     {
