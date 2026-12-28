@@ -1,8 +1,24 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-28T01:52:16.662759+00:00",
+  "updatedAt": "2026-12-28T09:08:34.741957+00:00",
   "items": [
+    {
+      "title": "England call up spinner Leach for third Test",
+      "description": "England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 28 Dec 2026 09:00:58 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Blundell hits century as Australia struggle against New Zealand - third Test scorecard",
+      "description": "Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237191?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237191#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "Captain's dream Atkinson a true all-rounder - Agnew",
       "description": "Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.",
@@ -32,15 +48,7 @@
       "description": "Australia wicketkeeper Alex Carey - playing with a broken finger - takes three catches as his side keep themselves in the third Test of the series against New Zealand.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cqlyy553xed5o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 27 Dec 2026 11:22:46 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqlyy553xed5o#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "India beat Sri Lanka in high-scoring third T20 - scorecard",
-      "description": "Latest scorecard as India face Sri Lanka in the third T20 international in Pune.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237267?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237267#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqlyy553xed5o#1",
       "source": "BBC Sport"
     },
     {
@@ -48,7 +56,7 @@
       "description": "Boundary pegs that caused an injury to Joe Root will be removed before the second day of England's second Test against South Africa at Centurion Park.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 26 Dec 2026 17:39:04 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o#1",
       "source": "BBC Sport"
     },
     {
@@ -80,7 +88,7 @@
       "description": "Test your knowledge with BBC Sport's big cricket quiz of 2026.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 25 Dec 2026 08:25:35 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo#2",
       "source": "BBC Sport"
     },
     {
@@ -88,7 +96,7 @@
       "description": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 25 Dec 2026 09:43:10 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo#2",
       "source": "BBC Sport"
     },
     {
@@ -129,22 +137,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cm933pzqd43vo?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 23 Dec 2026 14:29:51 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cm933pzqd43vo#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Jansen returns to Gloucestershire for 2027",
-      "description": "South Africa fast bowler Duan Jansen will return to Gloucestershire for 2027 in a new multi-format deal.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cxm224qevg5mo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 10:34:01 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cxm224qevg5mo#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Fraser-McGurk hits fastest BBL century off 32 balls",
-      "description": "Australia batter Jake Fraser-McGurk's record 136 off 50 balls leads Melbourne Renegades to victory over the Sydney Sixers in the Big Bash League.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 22 Dec 2026 10:09:54 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqr7752j4grjo#2",
       "source": "BBC Sport"
     },
     {
@@ -241,6 +233,14 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 09 Jun 2026 12:57:25 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Famous fans celebrate 50 years of Aardman's animation magic",
+      "description": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
+      "published": "Mon, 21 Dec 2026 22:01:00 GMT",
+      "guid": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC#7",
       "source": "BBC Sport"
     }
   ]
