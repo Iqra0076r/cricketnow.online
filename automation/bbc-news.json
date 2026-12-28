@@ -1,8 +1,24 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-28T09:08:34.741957+00:00",
+  "updatedAt": "2026-12-28T20:30:09.253662+00:00",
   "items": [
+    {
+      "title": "Stokesian Sonny shows he can handle the heat",
+      "description": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 28 Dec 2026 19:06:37 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Brilliant Bedingham leaves England needing history",
+      "description": "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 28 Dec 2026 16:06:35 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "England call up spinner Leach for third Test",
       "description": "England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.",
@@ -36,11 +52,19 @@
       "source": "BBC Sport"
     },
     {
+      "title": "Chohan to have surgery on facial fracture after team-mate collision",
+      "description": "English spinner Jafer Chohan will have surgery on a facial fracture after colliding with Sydney Sixers team-mate Lachlan Shaw during their men's Big Bash League game against Brisbane Heat.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 27 Dec 2026 08:45:11 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo#1",
+      "source": "BBC Sport"
+    },
+    {
       "title": "Atkinson keeps England alive in gripping Test",
       "description": "Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 27 Dec 2026 15:54:26 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo#1",
       "source": "BBC Sport"
     },
     {
@@ -57,22 +81,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 26 Dec 2026 17:39:04 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o#1",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Chohan to have surgery on facial fracture after team-mate collision",
-      "description": "English spinner Jafer Chohan will have surgery on a facial fracture after colliding with Sydney Sixers team-mate Lachlan Shaw during their men's Big Bash League game against Brisbane Heat.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 08:45:11 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo#1",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Bavuma battles before England dismiss SA for 247",
-      "description": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 16:04:16 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o#1",
       "source": "BBC Sport"
     },
     {
@@ -233,14 +241,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 09 Jun 2026 12:57:25 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Famous fans celebrate 50 years of Aardman's animation magic",
-      "description": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
-      "published": "Mon, 21 Dec 2026 22:01:00 GMT",
-      "guid": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC#7",
       "source": "BBC Sport"
     }
   ]
