@@ -1,22 +1,38 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-29T14:20:41.207280+00:00",
+  "updatedAt": "2026-12-29T21:58:39.368722+00:00",
   "items": [
     {
-      "title": "England crumble to huge defeat in second Test",
-      "description": "England surrender to a chastening defeat in the second Test after their top-order is steamrollered by South Africa at Centurion Park.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 29 Dec 2026 13:15:53 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o#0",
+      "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
+      "description": "There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 19:13:29 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo#0",
       "source": "BBC Sport"
     },
     {
       "title": "Fleming 'learning a lot' from 'different' Brook",
       "description": "England head coach Stephen Fleming reflects on Harry Brook's batting approach after the 191-run thrashing in the second Test at Centurion.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 29 Dec 2026 14:13:51 GMT",
+      "published": "Tue, 29 Dec 2026 14:35:57 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
+      "description": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 13:57:24 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "England crumble to huge defeat in second Test",
+      "description": "England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 13:15:53 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o#0",
       "source": "BBC Sport"
     },
     {
@@ -28,6 +44,14 @@
       "source": "BBC Sport"
     },
     {
+      "title": "Test Match Special Podcast",
+      "description": "Joe Root reflects on England’s huge defeat to South Africa at Centurion.",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pwk2h8?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 16:11:00 GMT",
+      "guid": "https://www.bbc.co.uk/sounds/play/p0pwk2h8#0",
+      "source": "BBC Sport"
+    },
+    {
       "title": "Smith keeps Australia afloat against New Zealand - third Test scorecard",
       "description": "Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.",
       "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237191?at_medium=RSS&at_campaign=rss",
@@ -36,11 +60,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Stokesian Sonny shows he can handle the heat",
-      "description": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 19:06:37 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo#0",
+      "title": "South Africa's Markram fined after bat hits fan",
+      "description": "South Africa opener Aiden Markram is fined 20 per cent of his match fee after he threw a bat that rebounded and struck an England supporter.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 15:11:28 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go#1",
       "source": "BBC Sport"
     },
     {
@@ -48,7 +72,15 @@
       "description": "Latest scorecard as Hobart Hurricanes face Melbourne Stars in the Big Bash League.",
       "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243263?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 29 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243263#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243263#1",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Stokesian Sonny shows he can handle the heat",
+      "description": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 28 Dec 2026 19:06:37 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo#1",
       "source": "BBC Sport"
     },
     {
@@ -68,19 +100,19 @@
       "source": "BBC Sport"
     },
     {
+      "title": "BBC Sport's big cricket quiz of the year",
+      "description": "Test your knowledge with BBC Sport's big cricket quiz of 2026.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 08:25:35 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo#2",
+      "source": "BBC Sport"
+    },
+    {
       "title": "Chohan to have surgery on facial fracture after team-mate collision",
       "description": "English spinner Jafer Chohan will have surgery on a facial fracture after colliding with Sydney Sixers team-mate Lachlan Shaw during their men's Big Bash League game against Brisbane Heat.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 27 Dec 2026 08:45:11 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo#1",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "South Africa apology after Markram's bat hits fan",
-      "description": "South Africa apologise after a bat thrown by opener Aiden Markram rebounded and struck an England supporter on the second day of the second Test.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 17:50:43 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo#2",
       "source": "BBC Sport"
     },
     {
@@ -88,15 +120,7 @@
       "description": "Australia wicketkeeper Alex Carey - playing with a broken finger - takes three catches as his side keep themselves in the third Test of the series against New Zealand.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cqlyy553xed5o?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 27 Dec 2026 11:22:46 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqlyy553xed5o#1",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "BBC Sport's big cricket quiz of the year",
-      "description": "Test your knowledge with BBC Sport's big cricket quiz of 2026.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 08:25:35 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo#2",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqlyy553xed5o#2",
       "source": "BBC Sport"
     },
     {
@@ -124,27 +148,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Robinson ranked best bowler in world - two years after nearly retiring",
-      "description": "Ollie Robinson says being ranked as the world's number one Test bowler makes enduring the hard days of his England exile worthwhile.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 08:45:50 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ck3rrl0jv0e3o#2",
-      "source": "BBC Sport"
-    },
-    {
       "title": "D'Oliveira and Waite sign new Worcestershire deals",
       "description": "Worcestershire captain Brett D'Oliveira signs a new deal keeping him at New Road until 2028.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy00gq0rgx4o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 24 Dec 2026 11:18:42 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmy00gq0rgx4o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Carse avoids further sanction after regulator reprimand",
-      "description": "Brydon Carse is reprimanded by the Cricket Regulator for breaching the England and Wales Cricket Board's (ECB) professional conduct regulations following an incident outside a Derby nightclub in August, but has avoided any further sanctions.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/ckeqqn3ne4n2o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 12:01:37 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckeqqn3ne4n2o#2",
       "source": "BBC Sport"
     },
     {
@@ -233,14 +241,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Sep 2026 13:16:46 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o#6",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "What are the ICC pitch ratings and how does the system work?",
-      "description": "BBC Sport's Ask Me Anything team explains pitch ratings after the Lord's pitch was rated 'unsatisfactory' by ICC.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 09 Jun 2026 12:57:25 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
       "source": "BBC Sport"
     }
   ]
