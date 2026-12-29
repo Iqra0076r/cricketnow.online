@@ -1,8 +1,40 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-29T04:05:14.979052+00:00",
+  "updatedAt": "2026-12-29T14:20:41.207280+00:00",
   "items": [
+    {
+      "title": "England crumble to huge defeat in second Test",
+      "description": "England surrender to a chastening defeat in the second Test after their top-order is steamrollered by South Africa at Centurion Park.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 13:15:53 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Fleming 'learning a lot' from 'different' Brook",
+      "description": "England head coach Stephen Fleming reflects on Harry Brook's batting approach after the 191-run thrashing in the second Test at Centurion.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 14:13:51 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "A collective top-order disappointment - SA-England player ratings",
+      "description": "Player ratings from the second Test after South Africa's comprehensive win at Centurion Park set up a series decider in the new year.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cjzxxk2y4gx7o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 13:06:40 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cjzxxk2y4gx7o#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Smith keeps Australia afloat against New Zealand - third Test scorecard",
+      "description": "Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237191?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237191#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "Stokesian Sonny shows he can handle the heat",
       "description": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
@@ -12,11 +44,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Brilliant Bedingham leaves England needing history",
-      "description": "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 16:06:35 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o#0",
+      "title": "Stars thump Hurricanes - Big Bash scorecard",
+      "description": "Latest scorecard as Hobart Hurricanes face Melbourne Stars in the Big Bash League.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243263?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243263#0",
       "source": "BBC Sport"
     },
     {
@@ -24,7 +56,7 @@
       "description": "England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 28 Dec 2026 09:00:58 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o#1",
       "source": "BBC Sport"
     },
     {
@@ -32,15 +64,7 @@
       "description": "Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 27 Dec 2026 16:40:12 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "South Africa apology after Markram's bat hits fan",
-      "description": "South Africa apologise after a bat thrown by opener Aiden Markram rebounded and struck an England supporter on the second day of the second Test.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 17:50:43 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo#1",
       "source": "BBC Sport"
     },
     {
@@ -52,11 +76,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Atkinson keeps England alive in gripping Test",
-      "description": "Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 15:54:26 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo#1",
+      "title": "South Africa apology after Markram's bat hits fan",
+      "description": "South Africa apologise after a bat thrown by opener Aiden Markram rebounded and struck an England supporter on the second day of the second Test.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
+      "published": "Sun, 27 Dec 2026 17:50:43 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go#1",
       "source": "BBC Sport"
     },
     {
@@ -68,11 +92,19 @@
       "source": "BBC Sport"
     },
     {
+      "title": "BBC Sport's big cricket quiz of the year",
+      "description": "Test your knowledge with BBC Sport's big cricket quiz of 2026.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 25 Dec 2026 08:25:35 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo#2",
+      "source": "BBC Sport"
+    },
+    {
       "title": "Boundary pegs removed after injury to Root",
       "description": "Boundary pegs that caused an injury to Joe Root will be removed before the second day of England's second Test against South Africa at Centurion Park.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 26 Dec 2026 17:39:04 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o#2",
       "source": "BBC Sport"
     },
     {
@@ -80,15 +112,7 @@
       "description": "How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 25 Dec 2026 12:04:29 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o#1",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "BBC Sport's big cricket quiz of the year",
-      "description": "Test your knowledge with BBC Sport's big cricket quiz of 2026.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 08:25:35 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo#2",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o#2",
       "source": "BBC Sport"
     },
     {
@@ -121,22 +145,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/ckeqqn3ne4n2o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 23 Dec 2026 12:01:37 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckeqqn3ne4n2o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Lancashire sign England Lions paceman Finch",
-      "description": "Lancashire sign Worcestershire fast bowler Adam Finch - the first arrival since their mass reshuffle.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c5744lgegrjyo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 15:15:26 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5744lgegrjyo#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Sussex sign New Zealand seamer Randell",
-      "description": "Sussex sign New Zealand seamer Brett Randell for the first six matches of the 2027 County Championship season.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cm933pzqd43vo?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 23 Dec 2026 14:29:51 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cm933pzqd43vo#2",
       "source": "BBC Sport"
     },
     {
@@ -233,14 +241,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 09 Jun 2026 12:57:25 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Famous fans celebrate 50 years of Aardman's animation magic",
-      "description": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
-      "link": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
-      "published": "Mon, 21 Dec 2026 22:01:00 GMT",
-      "guid": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC#7",
       "source": "BBC Sport"
     }
   ]
