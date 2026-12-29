@@ -1,7 +1,7 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-28T20:30:09.253662+00:00",
+  "updatedAt": "2026-12-29T04:05:14.979052+00:00",
   "items": [
     {
       "title": "Stokesian Sonny shows he can handle the heat",
@@ -25,14 +25,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 28 Dec 2026 09:00:58 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Blundell hits century as Australia struggle against New Zealand - third Test scorecard",
-      "description": "Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237191?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237191#0",
       "source": "BBC Sport"
     },
     {
@@ -241,6 +233,14 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 09 Jun 2026 12:57:25 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Famous fans celebrate 50 years of Aardman's animation magic",
+      "description": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
+      "link": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
+      "published": "Mon, 21 Dec 2026 22:01:00 GMT",
+      "guid": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC#7",
       "source": "BBC Sport"
     }
   ]
