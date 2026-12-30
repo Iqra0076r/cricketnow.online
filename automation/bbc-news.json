@@ -1,7 +1,7 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-30T02:29:53.152234+00:00",
+  "updatedAt": "2026-12-30T11:28:18.211854+00:00",
   "items": [
     {
       "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
@@ -9,6 +9,14 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 29 Dec 2026 19:13:29 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Rain denies NZ chance of victory against Australia",
+      "description": "Rain in Melbourne denies New Zealand the chance to seal a series victory against Australia on the fifth day of the third Test.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 09:34:15 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o#0",
       "source": "BBC Sport"
     },
     {
@@ -48,7 +56,7 @@
       "description": "Joe Root reflects on England’s huge defeat to South Africa at Centurion.",
       "link": "https://www.bbc.co.uk/sounds/play/p0pwk2h8?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 29 Dec 2026 16:11:00 GMT",
-      "guid": "https://www.bbc.co.uk/sounds/play/p0pwk2h8#0",
+      "guid": "https://www.bbc.co.uk/sounds/play/p0pwk2h8#1",
       "source": "BBC Sport"
     },
     {
@@ -88,7 +96,7 @@
       "description": "Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 27 Dec 2026 16:40:12 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo#2",
       "source": "BBC Sport"
     },
     {
@@ -137,14 +145,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 25 Dec 2026 09:43:10 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "D'Oliveira and Waite sign new Worcestershire deals",
-      "description": "Worcestershire captain Brett D'Oliveira signs a new deal keeping him at New Road until 2028.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy00gq0rgx4o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 24 Dec 2026 11:18:42 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmy00gq0rgx4o#2",
       "source": "BBC Sport"
     },
     {
