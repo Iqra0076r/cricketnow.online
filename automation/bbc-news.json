@@ -1,8 +1,16 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-30T11:28:18.211854+00:00",
+  "updatedAt": "2026-12-30T23:18:03.989045+00:00",
   "items": [
+    {
+      "title": "England to discuss moving Root & Brook up order",
+      "description": "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 12:00:07 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "Fleming is a coach, not a magician - he needs time to fix England's top seven",
       "description": "There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.",
@@ -12,10 +20,10 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Rain denies NZ chance of victory against Australia",
-      "description": "Rain in Melbourne denies New Zealand the chance to seal a series victory against Australia on the fifth day of the third Test.",
+      "title": "'We'll see if I come back' - Smith casts doubt on MCG return",
+      "description": "Former Australia captain Steve Smith says \"we'll see if I come back\" to the Melbourne Cricket Ground (MCG) after rain denied New Zealand a chance to seal a series victory.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 09:34:15 GMT",
+      "published": "Wed, 30 Dec 2026 15:16:28 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o#0",
       "source": "BBC Sport"
     },
@@ -36,11 +44,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "England crumble to huge defeat in second Test",
-      "description": "England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 29 Dec 2026 13:15:53 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o#0",
+      "title": "Gilkes stars as Thunder thrash Scorchers - Big Bash scorecard",
+      "description": "Latest scorecard as Perth Scorchers face Sydney Thunder in the Big Bash League.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243264?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243264#0",
       "source": "BBC Sport"
     },
     {
@@ -68,11 +76,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Stars thump Hurricanes - Big Bash scorecard",
-      "description": "Latest scorecard as Hobart Hurricanes face Melbourne Stars in the Big Bash League.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243263?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 29 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243263#1",
+      "title": "England crumble to huge defeat in second Test",
+      "description": "England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 13:15:53 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o#1",
       "source": "BBC Sport"
     },
     {
@@ -233,14 +241,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Sep 2026 13:16:46 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o#6",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "What are the ICC pitch ratings and how does the system work?",
-      "description": "BBC Sport's Ask Me Anything team explains pitch ratings after the Lord's pitch was rated 'unsatisfactory' by ICC.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 09 Jun 2026 12:57:25 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
       "source": "BBC Sport"
     }
   ]
