@@ -1,8 +1,16 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-31T00:47:21.171523+00:00",
+  "updatedAt": "2026-12-31T08:51:03.283803+00:00",
   "items": [
+    {
+      "title": "Tribe could have lost some sight in right eye without Christmas operation",
+      "description": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 06:23:35 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "England to discuss moving Root & Brook up order",
       "description": "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.",
@@ -48,15 +56,7 @@
       "description": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 29 Dec 2026 13:57:24 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Gilkes stars as Thunder thrash Scorchers - Big Bash scorecard",
-      "description": "Latest scorecard as Perth Scorchers face Sydney Thunder in the Big Bash League.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243264?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243264#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo#1",
       "source": "BBC Sport"
     },
     {
@@ -96,7 +96,7 @@
       "description": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
       "published": "Mon, 28 Dec 2026 19:06:37 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo#2",
       "source": "BBC Sport"
     },
     {
@@ -145,14 +145,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 25 Dec 2026 12:04:29 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Tribe out of tour after Christmas Eve eye surgery",
-      "description": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 09:43:10 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo#2",
       "source": "BBC Sport"
     },
     {
@@ -241,6 +233,14 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Sep 2026 13:16:46 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o#6",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "What are the ICC pitch ratings and how does the system work?",
+      "description": "BBC Sport's Ask Me Anything team explains pitch ratings after the Lord's pitch was rated 'unsatisfactory' by ICC.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 09 Jun 2026 12:57:25 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
       "source": "BBC Sport"
     }
   ]
