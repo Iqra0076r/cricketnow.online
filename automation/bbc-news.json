@@ -1,7 +1,7 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-30T23:18:03.989045+00:00",
+  "updatedAt": "2026-12-31T00:47:21.171523+00:00",
   "items": [
     {
       "title": "England to discuss moving Root & Brook up order",
@@ -36,6 +36,14 @@
       "source": "BBC Sport"
     },
     {
+      "title": "Tailenders",
+      "description": "A full review of events in Centurion as South Africa level the series",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pwn00v?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 11:24:00 GMT",
+      "guid": "https://www.bbc.co.uk/sounds/play/p0pwn00v#0",
+      "source": "BBC Sport"
+    },
+    {
       "title": "Well-known English cricket figure linked to spiking and sexual assault allegations",
       "description": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss",
@@ -56,7 +64,7 @@
       "description": "Player ratings from the second Test after South Africa's comprehensive win at Centurion Park set up a series decider in the new year.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cjzxxk2y4gx7o?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 29 Dec 2026 13:06:40 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cjzxxk2y4gx7o#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cjzxxk2y4gx7o#1",
       "source": "BBC Sport"
     },
     {
@@ -92,19 +100,19 @@
       "source": "BBC Sport"
     },
     {
-      "title": "England call up spinner Leach for third Test",
-      "description": "England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 09:00:58 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o#1",
-      "source": "BBC Sport"
-    },
-    {
       "title": "Captain's dream Atkinson a true all-rounder - Agnew",
       "description": "Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 27 Dec 2026 16:40:12 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo#2",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "England call up spinner Leach for third Test",
+      "description": "England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o?at_medium=RSS&at_campaign=rss",
+      "published": "Mon, 28 Dec 2026 09:00:58 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o#2",
       "source": "BBC Sport"
     },
     {
@@ -121,14 +129,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 27 Dec 2026 08:45:11 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "'Tough as teak' - injured Carey helps keep Australia in third Test v NZ",
-      "description": "Australia wicketkeeper Alex Carey - playing with a broken finger - takes three catches as his side keep themselves in the third Test of the series against New Zealand.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cqlyy553xed5o?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 11:22:46 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqlyy553xed5o#2",
       "source": "BBC Sport"
     },
     {
