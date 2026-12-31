@@ -1,7 +1,7 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2026-12-31T08:51:03.283803+00:00",
+  "updatedAt": "2026-12-31T17:38:45.321710+00:00",
   "items": [
     {
       "title": "Tribe could have lost some sight in right eye without Christmas operation",
@@ -12,11 +12,27 @@
       "source": "BBC Sport"
     },
     {
+      "title": "Dropped spinner Lyon in Australia plans for India",
+      "description": "Nathan Lyon remains in Australia's plans for their Test tour of India despite being dropped for the series against New Zealand, says head coach Andrew McDonald.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c370059vk9r2o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 10:29:16 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c370059vk9r2o#0",
+      "source": "BBC Sport"
+    },
+    {
       "title": "England to discuss moving Root & Brook up order",
       "description": "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 30 Dec 2026 12:00:07 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Stokes leads way as Strikers beat Stars - Big Bash scorecard",
+      "description": "Latest scorecard as Adelaide Strikers face Melbourne Stars in the Big Bash League.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243265?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243265#0",
       "source": "BBC Sport"
     },
     {
@@ -36,11 +52,19 @@
       "source": "BBC Sport"
     },
     {
+      "title": "Can Ireland bridge 12-year gap in 2027?",
+      "description": "After some unforgettable days in 2026, BBC Sport NI looks ahead to the next 12 months in Irish cricket.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c3j4r7j1jyn1o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 10:46:24 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c3j4r7j1jyn1o#0",
+      "source": "BBC Sport"
+    },
+    {
       "title": "Fleming 'learning a lot' from 'different' Brook",
       "description": "England head coach Stephen Fleming reflects on Harry Brook's batting approach after the 191-run thrashing in the second Test at Centurion.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 29 Dec 2026 14:35:57 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo#1",
       "source": "BBC Sport"
     },
     {
@@ -48,7 +72,7 @@
       "description": "A full review of events in Centurion as South Africa level the series",
       "link": "https://www.bbc.co.uk/sounds/play/p0pwn00v?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 30 Dec 2026 11:24:00 GMT",
-      "guid": "https://www.bbc.co.uk/sounds/play/p0pwn00v#0",
+      "guid": "https://www.bbc.co.uk/sounds/play/p0pwn00v#1",
       "source": "BBC Sport"
     },
     {
@@ -68,14 +92,6 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Test Match Special Podcast",
-      "description": "Joe Root reflects on England’s huge defeat to South Africa at Centurion.",
-      "link": "https://www.bbc.co.uk/sounds/play/p0pwk2h8?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 29 Dec 2026 16:11:00 GMT",
-      "guid": "https://www.bbc.co.uk/sounds/play/p0pwk2h8#1",
-      "source": "BBC Sport"
-    },
-    {
       "title": "South Africa's Markram fined after bat hits fan",
       "description": "South Africa opener Aiden Markram is fined 20 per cent of his match fee after he threw a bat that rebounded and struck an England supporter.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
@@ -84,11 +100,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "England crumble to huge defeat in second Test",
-      "description": "England surrender to a chastening defeat in the second Test after their top order is steamrollered by South Africa at Centurion Park.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 29 Dec 2026 13:15:53 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq2dd4551l01o#1",
+      "title": "Test Match Special Podcast",
+      "description": "Joe Root reflects on England’s huge defeat to South Africa at Centurion.",
+      "link": "https://www.bbc.co.uk/sounds/play/p0pwk2h8?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 16:11:00 GMT",
+      "guid": "https://www.bbc.co.uk/sounds/play/p0pwk2h8#2",
       "source": "BBC Sport"
     },
     {
@@ -129,14 +145,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo?at_medium=RSS&at_campaign=rss",
       "published": "Sun, 27 Dec 2026 08:45:11 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Boundary pegs removed after injury to Root",
-      "description": "Boundary pegs that caused an injury to Joe Root will be removed before the second day of England's second Test against South Africa at Centurion Park.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o?at_medium=RSS&at_campaign=rss",
-      "published": "Sat, 26 Dec 2026 17:39:04 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cx244n8z0m82o#2",
       "source": "BBC Sport"
     },
     {
@@ -233,14 +241,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Sep 2026 13:16:46 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o#6",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "What are the ICC pitch ratings and how does the system work?",
-      "description": "BBC Sport's Ask Me Anything team explains pitch ratings after the Lord's pitch was rated 'unsatisfactory' by ICC.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 09 Jun 2026 12:57:25 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
       "source": "BBC Sport"
     }
   ]
