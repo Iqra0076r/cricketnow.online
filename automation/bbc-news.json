@@ -1,14 +1,38 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2027-01-01T04:52:13.660564+00:00",
+  "updatedAt": "2027-01-01T14:17:56.706640+00:00",
   "items": [
+    {
+      "title": "Patterson-White can handle decider - Atkinson",
+      "description": "Liam Patterson-White can handle the prospect of making his Test debut in England’s series decider against South Africa, says Gus Atkinson.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 12:36:19 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "Tribe could have lost some sight in right eye without Christmas operation",
       "description": "England batter Asa Tribe reveals he could have lost some sight in his right eye if he had not undergone emergency surgery on Christmas Eve.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 31 Dec 2026 06:23:35 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cjzxx150rrpwo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Heat thrash Hurricanes by eight wickets - Big Bash scorecard",
+      "description": "Latest scorecard as Brisbane Heat face Hobart Hurricanes in the Big Bash League.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243267?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243267#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Sixers beat Renegades by one run - Big Bash scorecard",
+      "description": "Latest scorecard as Melbourne Renegades face Sydney Sixers in the Big Bash League.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243266?at_medium=RSS&at_campaign=rss",
+      "published": "Fri, 01 Jan 2027 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243266#0",
       "source": "BBC Sport"
     },
     {
@@ -40,23 +64,7 @@
       "description": "There is an inescapable feeling that England’s Test batting is Root, Harry Brook, five other guys and the tail - and Stephen Fleming will need time to rectify it.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 29 Dec 2026 19:13:29 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "'We'll see if I come back' - Smith casts doubt on MCG return",
-      "description": "Former Australia captain Steve Smith says \"we'll see if I come back\" to the Melbourne Cricket Ground (MCG) after rain denied New Zealand a chance to seal a series victory.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 15:16:28 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Can Ireland bridge 12-year gap in 2027?",
-      "description": "After some unforgettable days in 2026, BBC Sport NI looks ahead to the next 12 months in Irish cricket.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c3j4r7j1jyn1o?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 10:46:24 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c3j4r7j1jyn1o#0",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmy44l71k8ezo#1",
       "source": "BBC Sport"
     },
     {
@@ -65,6 +73,22 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 29 Dec 2026 14:35:57 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvgll0125xnxo#1",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "'We'll see if I come back' - Smith casts doubt on MCG return",
+      "description": "Former Australia captain Steve Smith says \"we'll see if I come back\" to the Melbourne Cricket Ground (MCG) after rain denied New Zealand a chance to seal a series victory.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o?at_medium=RSS&at_campaign=rss",
+      "published": "Wed, 30 Dec 2026 15:16:28 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmdxxq322637o#1",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Can Ireland bridge 12-year gap in 2027?",
+      "description": "After some unforgettable days in 2026, BBC Sport NI looks ahead to the next 12 months in Irish cricket.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c3j4r7j1jyn1o?at_medium=RSS&at_campaign=rss",
+      "published": "Thu, 31 Dec 2026 10:46:24 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c3j4r7j1jyn1o#1",
       "source": "BBC Sport"
     },
     {
@@ -80,23 +104,7 @@
       "description": "Police investigating a well-known figure in English cricket over allegations of spiking and sexual assault have submitted a file of evidence to the CPS.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 29 Dec 2026 13:57:24 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo#1",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "A collective top-order disappointment - SA-England player ratings",
-      "description": "Player ratings from the second Test after South Africa's comprehensive win at Centurion Park set up a series decider in the new year.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cjzxxk2y4gx7o?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 29 Dec 2026 13:06:40 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cjzxxk2y4gx7o#1",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "South Africa's Markram fined after bat hits fan",
-      "description": "South Africa opener Aiden Markram is fined 20 per cent of his match fee after he threw a bat that rebounded and struck an England supporter.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 29 Dec 2026 15:11:28 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go#1",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cwvgge0d2jvpo#2",
       "source": "BBC Sport"
     },
     {
@@ -105,6 +113,22 @@
       "link": "https://www.bbc.co.uk/sounds/play/p0pwk2h8?at_medium=RSS&at_campaign=rss",
       "published": "Tue, 29 Dec 2026 16:11:00 GMT",
       "guid": "https://www.bbc.co.uk/sounds/play/p0pwk2h8#2",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "A collective top-order disappointment - SA-England player ratings",
+      "description": "Player ratings from the second Test after South Africa's comprehensive win at Centurion Park set up a series decider in the new year.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cjzxxk2y4gx7o?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 13:06:40 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cjzxxk2y4gx7o#2",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "South Africa's Markram fined after bat hits fan",
+      "description": "South Africa opener Aiden Markram is fined 20 per cent of his match fee after he threw a bat that rebounded and struck an England supporter.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 29 Dec 2026 15:11:28 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go#2",
       "source": "BBC Sport"
     },
     {
@@ -124,35 +148,11 @@
       "source": "BBC Sport"
     },
     {
-      "title": "England call up spinner Leach for third Test",
-      "description": "England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o?at_medium=RSS&at_campaign=rss",
-      "published": "Mon, 28 Dec 2026 09:00:58 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o#2",
-      "source": "BBC Sport"
-    },
-    {
       "title": "BBC Sport's big cricket quiz of the year",
       "description": "Test your knowledge with BBC Sport's big cricket quiz of 2026.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo?at_medium=RSS&at_campaign=rss",
       "published": "Fri, 25 Dec 2026 08:25:35 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Chohan to have surgery on facial fracture after team-mate collision",
-      "description": "English spinner Jafer Chohan will have surgery on a facial fracture after colliding with Sydney Sixers team-mate Lachlan Shaw during their men's Big Bash League game against Brisbane Heat.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo?at_medium=RSS&at_campaign=rss",
-      "published": "Sun, 27 Dec 2026 08:45:11 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvwyy4k056plo#2",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "When England's players held a Christmas panto",
-      "description": "How Elton John, Geoffrey Boycott dressed as a baby and Mike Gatting's alarm clock were all part of an England tour at Christmas.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 25 Dec 2026 12:04:29 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cq622m64gd85o#2",
       "source": "BBC Sport"
     },
     {
