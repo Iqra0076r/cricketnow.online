@@ -1,8 +1,16 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2027-01-02T02:21:25.753661+00:00",
+  "updatedAt": "2027-01-02T11:00:05.280257+00:00",
   "items": [
+    {
+      "title": "The sidearm men - meet England's secret weapons",
+      "description": "How sidearm specialists Saurabh Ambatkar and Aalim Ansari are helping England on a Test tour for the first time.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 02 Jan 2027 06:41:20 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "Patterson-White can handle decider - Atkinson",
       "description": "Liam Patterson-White can handle the prospect of making his Test debut in England’s series decider against South Africa, says Gus Atkinson.",
@@ -28,14 +36,6 @@
       "source": "BBC Sport"
     },
     {
-      "title": "Sixers beat Renegades by one run - Big Bash scorecard",
-      "description": "Latest scorecard as Melbourne Renegades face Sydney Sixers in the Big Bash League.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243266?at_medium=RSS&at_campaign=rss",
-      "published": "Fri, 01 Jan 2027 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243266#0",
-      "source": "BBC Sport"
-    },
-    {
       "title": "Dropped spinner Lyon in Australia plans for India",
       "description": "Nathan Lyon remains in Australia's plans for their Test tour of India despite being dropped for the series against New Zealand, says head coach Andrew McDonald.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c370059vk9r2o?at_medium=RSS&at_campaign=rss",
@@ -49,14 +49,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 30 Dec 2026 12:00:07 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "Stokes leads way as Strikers beat Stars - Big Bash scorecard",
-      "description": "Latest scorecard as Adelaide Strikers face Melbourne Stars in the Big Bash League.",
-      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243265?at_medium=RSS&at_campaign=rss",
-      "published": "Thu, 31 Dec 2026 00:00:00 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243265#0",
       "source": "BBC Sport"
     },
     {
@@ -241,6 +233,14 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Sep 2026 13:16:46 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o#6",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "What are the ICC pitch ratings and how does the system work?",
+      "description": "BBC Sport's Ask Me Anything team explains pitch ratings after the Lord's pitch was rated 'unsatisfactory' by ICC.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
+      "published": "Tue, 09 Jun 2026 12:57:25 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
       "source": "BBC Sport"
     }
   ]
