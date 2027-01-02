@@ -1,14 +1,30 @@
 {
   "source": "BBC Sport Cricket RSS",
   "feedUrl": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
-  "updatedAt": "2027-01-02T11:00:05.280257+00:00",
+  "updatedAt": "2027-01-02T17:45:40.989755+00:00",
   "items": [
+    {
+      "title": "Brook is not scared of high pace, says Root",
+      "description": "Joe Root defends Harry Brook after former South Africa captain Graeme Smith accused the England batter of being “scared” of fast bowling.",
+      "link": "https://www.bbc.co.uk/sport/cricket/articles/c60mmr74jjjmo?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 02 Jan 2027 15:47:06 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c60mmr74jjjmo#0",
+      "source": "BBC Sport"
+    },
     {
       "title": "The sidearm men - meet England's secret weapons",
       "description": "How sidearm specialists Saurabh Ambatkar and Aalim Ansari are helping England on a Test tour for the first time.",
       "link": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo?at_medium=RSS&at_campaign=rss",
       "published": "Sat, 02 Jan 2027 06:41:20 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/ckpqqe77nnepo#0",
+      "source": "BBC Sport"
+    },
+    {
+      "title": "Scorchers skittled for 72 in thrashing by Thunder - Big Bash scorecard",
+      "description": "Latest scorecard as Sydney Thunder face Perth Scorchers in the Big Bash League.",
+      "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243268?at_medium=RSS&at_campaign=rss",
+      "published": "Sat, 02 Jan 2027 00:00:00 GMT",
+      "guid": "https://www.bbc.co.uk/sport/cricket/scorecard/e-243268#0",
       "source": "BBC Sport"
     },
     {
@@ -41,14 +57,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c370059vk9r2o?at_medium=RSS&at_campaign=rss",
       "published": "Thu, 31 Dec 2026 10:29:16 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c370059vk9r2o#0",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "England to discuss moving Root & Brook up order",
-      "description": "England will have a discussion about moving Joe Root and Harry Brook higher in the batting order, according to coach Stephen Fleming.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po?at_medium=RSS&at_campaign=rss",
-      "published": "Wed, 30 Dec 2026 12:00:07 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/c9gkkmln345po#0",
       "source": "BBC Sport"
     },
     {
@@ -233,14 +241,6 @@
       "link": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o?at_medium=RSS&at_campaign=rss",
       "published": "Wed, 02 Sep 2026 13:16:46 GMT",
       "guid": "https://www.bbc.co.uk/sport/cricket/articles/c5ye2jzyqw9o#6",
-      "source": "BBC Sport"
-    },
-    {
-      "title": "What are the ICC pitch ratings and how does the system work?",
-      "description": "BBC Sport's Ask Me Anything team explains pitch ratings after the Lord's pitch was rated 'unsatisfactory' by ICC.",
-      "link": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo?at_medium=RSS&at_campaign=rss",
-      "published": "Tue, 09 Jun 2026 12:57:25 GMT",
-      "guid": "https://www.bbc.co.uk/sport/cricket/articles/cvg1gnd9zmyo#6",
       "source": "BBC Sport"
     }
   ]
